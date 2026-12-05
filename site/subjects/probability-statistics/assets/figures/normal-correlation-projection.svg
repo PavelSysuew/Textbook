@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="380" viewBox="0 0 720 380" role="img" aria-labelledby="title desc">
+<title id="title">Ортогональная проекция X на пространство функций Y</title><desc id="desc">Вектор X выходит из начала координат; его проекция X̂ лежит в подпространстве функций наблюдения Y; ошибка изображена перпендикуляром.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#245582"/></marker><marker id="err" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#a84935"/></marker></defs>
+<rect x="0" y="0" width="720" height="380" rx="8" fill="#ffffff"/>
+<path d="M52 242 Q18 158 135 137 Q276 107 523 167 Q690 206 664 282 Q650 350 406 339 Q115 348 52 242Z" fill="#e9f0f7" stroke="#7692aa" stroke-width="2"/>
+<g stroke="#245582" stroke-width="2.5" marker-end="url(#arrow)" fill="none"><path d="M177 229L101 178"/><path d="M177 229L92 252"/><path d="M177 229L154 304"/><path d="M177 229L274 306"/><path d="M177 229L465 243" stroke-width="3"/><path d="M177 229L465 62" stroke-width="3"/></g>
+<path d="M465 243L465 62" stroke="#a84935" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#err)"/>
+<path d="M445 242L445 222L465 223" fill="none" stroke="#333" stroke-width="1.7"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="19" fill="#18334c"><text x="160" y="223">O</text><text x="474" y="57" font-style="italic">X</text><text x="477" y="265" font-style="italic">X̂ = M[X | Y]</text><text x="324" y="321" font-size="16">Подпространство функций g(Y)</text><text x="480" y="147" fill="#a84935" font-size="17">X − X̂</text></g>
+</svg>

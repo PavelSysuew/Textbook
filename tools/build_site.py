@@ -99,7 +99,7 @@ def number_label(markup: str, paragraph: bool = False) -> str:
 def make_toc(fragment: str, manual_outline: str, outline_id: str) -> str:
     outline = manual_outline
     if not outline:
-        matches = re.findall(r'<h([234])\s+id="([^"]+)"[^>]*>(.*?)</h\1>', fragment, flags=re.S)
+        matches = re.findall(r'<h([234])\b[^>]*\sid="([^"]+)"[^>]*>(.*?)</h\1>', fragment, flags=re.S)
         if len(matches) < 2:
             return ''
         links = []
