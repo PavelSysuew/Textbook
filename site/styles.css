@@ -490,10 +490,15 @@ details[open] > summary::after { content: "−"; }
 @media (min-width: 1280px) {
   .has-toc .content {
     display: grid;
-    grid-template-columns: minmax(0, var(--book-reading-width)) var(--outline-width);
+    grid-template-columns: minmax(0, 1fr) var(--outline-width);
     grid-template-areas: "heading toc" "reading toc";
     gap: 0 var(--column-gap);
     max-width: none;
+  }
+  .has-toc :is(.reading-heading, .reading-body) {
+    width: 100%;
+    max-width: var(--book-reading-width);
+    justify-self: center;
   }
   .has-toc .reading-heading { grid-area: heading; }
   .has-toc .reading-body { grid-area: reading; }
@@ -509,6 +514,17 @@ details[open] > summary::after { content: "−"; }
   }
   .has-toc .page-toc summary { padding-top: 0; }
   .has-toc .page-toc nav { max-height: calc(100dvh - var(--header-height) - 85px); }
+}
+
+@media (min-width: 960px) {
+  .topbar-inner, .shell { max-width: none; }
+  .topbar-inner { padding-inline: 16px; }
+  .sidebar { padding-inline-start: 16px; }
+  .content-wrap {
+    --book-reading-width: 1280px;
+    --column-gap: clamp(20px, 1.5vw, 28px);
+    padding-inline-end: 16px;
+  }
 }
 
 @media (max-width: 959px) {
