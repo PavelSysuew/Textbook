@@ -19,6 +19,9 @@ book:
       chapters:
         - subjects/probability-statistics/index.qmd
         - subjects/probability-statistics/lectures/lecture-01-multivariate-normal.qmd
+        - subjects/probability-statistics/lectures/lecture-02-normal-correlation.qmd
+        - subjects/probability-statistics/lectures/practice-01-multivariate-normal.qmd
+        - subjects/probability-statistics/lectures/practice-02-conditional-distribution.qmd
     - part: "Криптография"
       chapters:
         - subjects/cryptography/index.qmd

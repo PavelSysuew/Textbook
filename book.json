@@ -31,6 +31,21 @@
           "file": "subjects/probability-statistics/lectures/lecture-01-multivariate-normal.qmd",
           "title": "Лекция 1. Многомерное нормальное распределение",
           "label": "Лекция"
+        },
+        {
+          "file": "subjects/probability-statistics/lectures/lecture-02-normal-correlation.qmd",
+          "title": "Лекция 2. Нормальная корреляция",
+          "label": "Лекция"
+        },
+        {
+          "file": "subjects/probability-statistics/lectures/practice-01-multivariate-normal.qmd",
+          "title": "Практическое занятие 1. Многомерное нормальное распределение",
+          "label": "Лекция"
+        },
+        {
+          "file": "subjects/probability-statistics/lectures/practice-02-conditional-distribution.qmd",
+          "title": "Практическое занятие 2. Условное распределение",
+          "label": "Лекция"
         }
       ]
     },

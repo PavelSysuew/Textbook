@@ -1,0 +1,555 @@
+---
+title: "ПЗ 2. Условное распределение и среднеквадратически оптимальное оценивание"
+toc: true
+toc-depth: 3
+---
+
+## Содержание {.unnumbered}
+
+1. Задача 1. Условное распределение гауссовского вектора
+   - Выделение блоков ковариационной матрицы
+   - Обращение $K_Y$
+   - Условное математическое ожидание
+   - Условная ковариационная матрица
+2. Задача 2. Оценивание в модели $Y=X+\varepsilon$
+   - Оценка $Y$ по наблюдению $X$
+   - Центрирование и вычисление ковариации
+   - Оценка $X$ по наблюдению $Y$
+3. Задача 3. Оценка по двум наблюдениям
+   - Векторы математического ожидания
+   - Взаимные ковариации
+   - Ковариационная матрица наблюдений
+   - Обращение матрицы и получение оценки
+4. Задача 4. Восстановление параметров по характеристической функции
+5. Дополнительные задания с решениями
+6. Основные формулы
+
+## Задача 1. Условное распределение
+
+**Условие.** Пусть совместный гауссовский вектор имеет распределение
+
+$$
+\begin{pmatrix}X_1\\X_2\\Y_1\\Y_2\end{pmatrix}\sim N\left(\begin{pmatrix}1\\2\\3\\4\end{pmatrix},\begin{pmatrix}2&1&0&-1\\1&2&0&0\\0&0&1&-1\\-1&0&-1&2\end{pmatrix}\right).
+$$
+
+Найти условное распределение $X=(X_1,X_2)^T$ при известном $Y=(Y_1,Y_2)^T$.
+
+### Решение
+
+По теореме о нормальной корреляции (теорема 2.2)
+
+$$
+\operatorname{Law}(X\mid Y=y)=N(\mu(y),\Delta),
+$$
+
+где
+
+$$
+\mu(y)=M[X\mid Y=y]=m_X+K_{XY}K_Y^{-1}(y-m_Y),
+$$
+
+$$
+\Delta=K_X-K_{XY}K_Y^{-1}K_{YX}.
+$$
+
+Из условия выделим блоки:
+
+$$
+m_X=\begin{pmatrix}1\\2\end{pmatrix},\qquad m_Y=\begin{pmatrix}3\\4\end{pmatrix},
+$$
+
+$$
+K_X=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad K_{XY}=\begin{pmatrix}0&-1\\0&0\end{pmatrix},
+$$
+
+$$
+K_{YX}=K_{XY}^T=\begin{pmatrix}0&0\\-1&0\end{pmatrix},\qquad K_Y=\begin{pmatrix}1&-1\\-1&2\end{pmatrix}.
+$$
+
+#### Обратная матрица
+
+Найдём обратную к $K_Y$ матрицу $K_Y^{-1}$:
+
+$$
+\det K_Y=1\cdot2-(-1)(-1)=2-1=1,
+$$
+
+$$
+K_Y^{-1}=\begin{pmatrix}2&1\\1&1\end{pmatrix}.
+$$
+
+#### Условное математическое ожидание
+
+Сначала вычислим произведение:
+
+$$
+K_{XY}K_Y^{-1}=\begin{pmatrix}0&-1\\0&0\end{pmatrix}\begin{pmatrix}2&1\\1&1\end{pmatrix}=\begin{pmatrix}-1&-1\\0&0\end{pmatrix}.
+$$
+
+Подставим в формулу:
+
+$$
+\begin{aligned}
+\mu(y)&=\begin{pmatrix}1\\2\end{pmatrix}+\begin{pmatrix}0&-1\\0&0\end{pmatrix}\begin{pmatrix}2&1\\1&1\end{pmatrix}\begin{pmatrix}y_1-3\\y_2-4\end{pmatrix}\\
+&=\begin{pmatrix}1\\2\end{pmatrix}+\begin{pmatrix}-1&-1\\0&0\end{pmatrix}\begin{pmatrix}y_1-3\\y_2-4\end{pmatrix}\\
+&=\begin{pmatrix}1-(y_1-3)-(y_2-4)\\2\end{pmatrix}=\boxed{\begin{pmatrix}8-y_1-y_2\\2\end{pmatrix}}.
+\end{aligned}
+$$
+
+#### Условная ковариационная матрица
+
+$$
+K_{XY}K_Y^{-1}K_{YX}=\begin{pmatrix}-1&-1\\0&0\end{pmatrix}\begin{pmatrix}0&0\\-1&0\end{pmatrix}=\begin{pmatrix}1&0\\0&0\end{pmatrix}.
+$$
+
+Отсюда
+
+$$
+\Delta=\begin{pmatrix}2&1\\1&2\end{pmatrix}-\begin{pmatrix}1&0\\0&0\end{pmatrix}=\boxed{\begin{pmatrix}1&1\\1&2\end{pmatrix}}.
+$$
+
+**Ответ:**
+
+$$
+\boxed{\operatorname{Law}(X\mid Y=y)=N\left(\begin{pmatrix}8-y_1-y_2\\2\end{pmatrix},\begin{pmatrix}1&1\\1&2\end{pmatrix}\right).}
+$$
+
+::: {.callout-note title="Дополнительное объяснение"}
+Условное ожидание второй компоненты равно $2$ независимо от наблюдений: соответствующая строка $K_{XY}$ равна нулю. Однако между $X_1$ и $X_2$ сохраняется условная ковариация $1$. Если дополнительно требуется найти среднеквадратически оптимальную оценку, то $\hat X=\mu(Y)=(8-Y_1-Y_2,2)^T$, а её минимальная среднеквадратическая ошибка равна $\operatorname{tr}\Delta=1+2=3$.
+:::
+
+## Задача 2. Оценивание в модели $Y=X+\varepsilon$
+
+Пример 1.3, § 1 (Панков).
+
+**Условие.** Пусть $Y=X+\varepsilon$, где
+
+$$
+X\sim N(m_X,D_X),\quad D_X>0,\qquad \varepsilon\sim N(m_\varepsilon,D_\varepsilon),
+$$
+
+причём случайные величины $X$ и $\varepsilon$ независимы. Найти среднеквадратически оптимальные оценки для $Y$ по наблюдению $X$ и для $X$ по наблюдению $Y$.
+
+### 1. Оценка $Y$ по наблюдению $X$
+
+По теореме 2.2
+
+$$
+\hat Y=g(X)=m_{Y\mid X}=m_Y+K_{YX}K_X^{-1}(X-m_X).
+$$
+
+Здесь $K_{YX}=\operatorname{cov}(Y,X)$, а $K_X=\operatorname{cov}(X,X)=D_X$ — дисперсия $X$.
+
+**Центрирование** — вычитание математического ожидания из случайной величины, чтобы её среднее стало равно нулю:
+
+$$
+\overset{\circ}{X}=X-M[X]=X-m_X,\qquad M[\overset{\circ}{X}]=0.
+$$
+
+Аналогично $\overset{\circ}{\varepsilon}=\varepsilon-m_\varepsilon$, $\overset{\circ}{Y}=Y-m_Y=\overset{\circ}{X}+\overset{\circ}{\varepsilon}$.
+
+Ковариация:
+
+$$
+\begin{aligned}
+K_{YX}&=\operatorname{cov}(Y,X)=M[\overset{\circ}{Y}\overset{\circ}{X}]\\
+&=M[(\overset{\circ}{X}+\overset{\circ}{\varepsilon})\overset{\circ}{X}]\\
+&=D[X]+K_{\varepsilon X}=D_X,
+\end{aligned}
+$$
+
+поскольку $K_{\varepsilon X}=\operatorname{cov}(\varepsilon,X)=0$ в силу независимости $\varepsilon$ и $X$.
+
+Кроме того,
+
+$$
+K_X=\operatorname{cov}(X,X)=D_X,
+$$
+
+$$
+m_Y=M[X+\varepsilon]=m_X+m_\varepsilon.
+$$
+
+Подставим:
+
+$$
+\begin{aligned}
+\hat Y&=m_X+m_\varepsilon+D_XD_X^{-1}(X-m_X)\\
+&=m_X+m_\varepsilon+X-m_X=X+m_\varepsilon.
+\end{aligned}
+$$
+
+Таким образом,
+
+$$
+\boxed{\hat Y=X+m_\varepsilon.}
+$$
+
+### 2. Оценка $X$ по наблюдению $Y$
+
+Теперь роли меняются:
+
+$$
+\hat X=g(Y)=m_{X\mid Y}.
+$$
+
+По теореме о нормальной корреляции
+
+$$
+\begin{aligned}
+\hat X&=m_X+K_{XY}K_Y^{-1}(Y-m_Y)\\
+&=m_X+D_XK_Y^{-1}(Y-m_X-m_\varepsilon).
+\end{aligned}
+$$
+
+Вычислим дисперсию наблюдения $Y$:
+
+$$
+\begin{aligned}
+K_Y&=\operatorname{cov}(Y,Y)=D_Y=D[X+\varepsilon]\\
+&=D_X+D_\varepsilon+2\operatorname{cov}(X,\varepsilon)\\
+&=D_X+D_\varepsilon.
+\end{aligned}
+$$
+
+Дисперсии складываются без слагаемого $2\operatorname{cov}(X,\varepsilon)$, так как $X$ и $\varepsilon$ независимы. Следовательно,
+
+$$
+\boxed{\hat X=m_X+\frac{D_X}{D_X+D_\varepsilon}(Y-m_X-m_\varepsilon).}
+$$
+
+**Ответ:**
+
+$$
+\boxed{\hat Y=X+m_\varepsilon,\qquad \hat X=m_X+\frac{D_X}{D_X+D_\varepsilon}(Y-m_X-m_\varepsilon).}
+$$
+
+::: {.callout-note title="Дополнительное объяснение: среднеквадратические ошибки"}
+Для первой оценки $Y-\hat Y=\varepsilon-m_\varepsilon$, поэтому $M[(Y-\hat Y)^2]=D_\varepsilon$.
+
+Для второй оценки условная дисперсия равна
+
+$$
+\begin{aligned}
+\Delta&=D_X-D_X(D_X+D_\varepsilon)^{-1}D_X\\
+&=D_X-\frac{D_X^2}{D_X+D_\varepsilon}=\frac{D_XD_\varepsilon}{D_X+D_\varepsilon}.
+\end{aligned}
+$$
+
+Это и есть минимальная среднеквадратическая ошибка. При $D_\varepsilon=0$ наблюдение после вычитания $m_\varepsilon$ полностью определяет $X$. При росте $D_\varepsilon$ коэффициент при наблюдении уменьшается, и оценка приближается к априорному среднему $m_X$.
+:::
+
+## Задача 3. Оценка по двум наблюдениям
+
+Задача № 6, § 1 (Панков).
+
+**Условие.** Получены два наблюдения
+
+$$
+Y_k=2X+\varepsilon_k,\qquad k=1,2.
+$$
+
+Ошибки наблюдения $\varepsilon_1$ и $\varepsilon_2$ не зависят друг от друга и от $X$ и имеют распределение $N(0,1)$. Найти среднеквадратически оптимальную оценку $\hat X$ для $X$ по наблюдениям $Y=(Y_1,Y_2)^T$.
+
+::: {.callout-warning title="Уточнение условия — требуется сверка"}
+В постановке не указано распределение $X$. Из дальнейших вычислений следуют используемые параметры $m_X=1$ и $D_X=4$. Для применения теоремы 2.2 примем дополнительно $X\sim N(1,4)$ и совместную независимость $X,\varepsilon_1,\varepsilon_2$. При одних только заданных первых и вторых моментах полученная формула даёт оптимальную аффинную оценку, но её оптимальность среди всех измеримых функций не гарантируется. Нормальность $X$ необходимо сверить с полным условием задачи.
+:::
+
+### Решение
+
+$$
+\hat X=m_X+K_{XY}K_Y^{-1}(Y-m_Y).
+$$
+
+#### 1. Математические ожидания
+
+$$
+m_X=1,\qquad m_{Y_k}=M[2X+\varepsilon_k]=2\cdot1+0=2,
+$$
+
+$$
+m_Y=\begin{pmatrix}2\\2\end{pmatrix}.
+$$
+
+#### 2. Взаимные ковариации
+
+Так как $\varepsilon_k$ не зависит от $X$,
+
+$$
+\begin{aligned}
+\operatorname{cov}(X,Y_k)&=\operatorname{cov}(X,2X+\varepsilon_k)\\
+&=2\operatorname{cov}(X,X)+\operatorname{cov}(X,\varepsilon_k)\\
+&=2\cdot4+0=8.
+\end{aligned}
+$$
+
+Следовательно,
+
+$$
+K_{XY}=(8\;8),\qquad K_{YX}=\begin{pmatrix}8\\8\end{pmatrix}.
+$$
+
+::: {.callout-warning title="Исправление исходной записи"}
+Взаимная ковариация $K_{XY}$ записывается строкой $(8\;8)$, а не столбцом. Действительно, $X$ — скаляр, а $Y$ — двумерный вектор, поэтому $K_{XY}$ имеет размер $1\times2$. Столбец $(8,8)^T$ является блоком $K_{YX}$. В последующих вычислениях используется правильная строка.
+:::
+
+#### 3. Ковариационная матрица наблюдений
+
+**Диагональные элементы (дисперсии):**
+
+$$
+\begin{aligned}
+D[Y_k]&=D[2X+\varepsilon_k]\\
+&=D[2X]+D[\varepsilon_k]+2\operatorname{cov}(2X,\varepsilon_k)\\
+&=2^2D[X]+D[\varepsilon_k]=4\cdot4+1=17.
+\end{aligned}
+$$
+
+**Внедиагональные элементы:**
+
+$$
+\begin{aligned}
+\operatorname{cov}(Y_1,Y_2)&=\operatorname{cov}(2X+\varepsilon_1,2X+\varepsilon_2)\\
+&=4D[X]+2\operatorname{cov}(X,\varepsilon_2)+2\operatorname{cov}(\varepsilon_1,X)+\operatorname{cov}(\varepsilon_1,\varepsilon_2)\\
+&=4D[X]+\operatorname{cov}(\varepsilon_1,\varepsilon_2)=16+0=16.
+\end{aligned}
+$$
+
+Таким образом,
+
+$$
+K_Y=\begin{pmatrix}17&16\\16&17\end{pmatrix}.
+$$
+
+#### 4. Обратная матрица
+
+$$
+\det K_Y=17^2-16^2=(17-16)(17+16)=33,
+$$
+
+$$
+K_Y^{-1}=\frac1{33}\begin{pmatrix}17&-16\\-16&17\end{pmatrix}.
+$$
+
+#### 5. Получение оценки
+
+$$
+\begin{aligned}
+K_{XY}K_Y^{-1}&=\frac1{33}(8\;8)\begin{pmatrix}17&-16\\-16&17\end{pmatrix}\\
+&=\frac1{33}(8\cdot17-8\cdot16\;\; -8\cdot16+8\cdot17)\\
+&=\frac8{33}(1\;1).
+\end{aligned}
+$$
+
+Подставим:
+
+$$
+\begin{aligned}
+\hat X&=1+\frac8{33}(1\;1)\begin{pmatrix}Y_1-2\\Y_2-2\end{pmatrix}\\
+&=1+\frac8{33}(Y_1+Y_2-4)\\
+&=\frac{8(Y_1+Y_2)+1}{33}.
+\end{aligned}
+$$
+
+**Ответ (при уточнённом условии):**
+
+$$
+\boxed{\hat X=\frac{8(Y_1+Y_2)+1}{33}.}
+$$
+
+::: {.callout-note title="Дополнительное объяснение"}
+Оба наблюдения одинаково информативны, поэтому входят в оценку с одинаковыми коэффициентами. Минимальная среднеквадратическая ошибка при уточнённом гауссовском условии:
+
+$$
+\Delta=4-\frac8{33}(1\;1)\begin{pmatrix}8\\8\end{pmatrix}=4-\frac{128}{33}=\frac4{33}.
+$$
+
+Если $\overline Y=(Y_1+Y_2)/2$, то $\hat X=(16\overline Y+1)/33$. Наблюдения нельзя считать независимыми: хотя ошибки независимы, обе величины $Y_k$ содержат общий случайный сигнал $X$.
+:::
+
+## Задача 4. Характеристическая функция гауссовского вектора
+
+Задача № 5, § 1 (Панков).
+
+**Условие.** Случайный вектор $Z=\begin{pmatrix}X\\Y\end{pmatrix}$ имеет характеристическую функцию
+
+$$
+\psi_Z(\lambda_1,\lambda_2)=\exp\{\lambda_1\lambda_2-\lambda_1^2-1{,}5\lambda_2^2\}.
+$$
+
+Найти $M[(X-Y)^2]$.
+
+### Решение
+
+Для гауссовского вектора $Z\sim N(m,K)$
+
+$$
+\psi_Z(\lambda)=\exp\left\{i\lambda^Tm-\frac12\lambda^TK\lambda\right\},\qquad \lambda=\begin{pmatrix}\lambda_1\\\lambda_2\end{pmatrix}.
+$$
+
+Линейной мнимой части в показателе нет, поэтому $m=0$. Приравниваем показатели:
+
+$$
+-\frac12\lambda^TK\lambda=\lambda_1\lambda_2-\lambda_1^2-1{,}5\lambda_2^2.
+$$
+
+Домножим на $-2$:
+
+$$
+\lambda^TK\lambda=2\lambda_1^2-2\lambda_1\lambda_2+3\lambda_2^2.
+$$
+
+Сравнивая коэффициенты квадратичной формы, получаем
+
+$$
+K=\begin{pmatrix}2&-1\\-1&3\end{pmatrix},\qquad Z\sim N\left(\begin{pmatrix}0\\0\end{pmatrix},\begin{pmatrix}2&-1\\-1&3\end{pmatrix}\right).
+$$
+
+Матрица положительно определена, поскольку $2>0$ и $\det K=6-1=5>0$, поэтому указанная функция действительно определяет гауссовское распределение. Имеем
+
+$$
+m_X=m_Y=0,\qquad D[X]=2,\qquad D[Y]=3,\qquad \operatorname{cov}(X,Y)=-1.
+$$
+
+Раскрываем квадрат:
+
+$$
+M[(X-Y)^2]=M[X^2]-2M[XY]+M[Y^2].
+$$
+
+Вычислим слагаемые:
+
+$$
+M[X^2]=D[X]+M^2[X]=2+0=2,
+$$
+
+$$
+M[Y^2]=D[Y]+M^2[Y]=3+0=3,
+$$
+
+$$
+M[XY]=\operatorname{cov}(X,Y)+M[X]M[Y]=-1+0=-1.
+$$
+
+Следовательно,
+
+$$
+M[(X-Y)^2]=2-2(-1)+3=7.
+$$
+
+**Ответ:** $\boxed{7}$.
+
+::: {.callout-note title="Дополнительный способ решения"}
+Величина $X-Y=AZ$ при $A=(1\;-1)$ имеет нормальное распределение. Её среднее равно нулю, а дисперсия
+
+$$
+D[X-Y]=AKA^T=(1\;-1)\begin{pmatrix}2&-1\\-1&3\end{pmatrix}\begin{pmatrix}1\\-1\end{pmatrix}=7.
+$$
+
+Поэтому $X-Y\sim N(0,7)$ и $M[(X-Y)^2]=D[X-Y]+M^2[X-Y]=7$.
+:::
+
+## Дополнительные задания с решениями
+
+Следующие задания добавлены для закрепления тем занятия.
+
+### Задание 1. Условное распределение двух скалярных величин
+
+Пусть
+
+$$
+\begin{pmatrix}X\\Y\end{pmatrix}\sim N\left(\begin{pmatrix}1\\2\end{pmatrix},\begin{pmatrix}9&3\\3&4\end{pmatrix}\right).
+$$
+
+Найти распределение $X\mid Y=y$, оптимальную оценку и среднеквадратическую ошибку при $y=6$.
+
+**Решение.** $K_X=9$, $K_Y=4$, $K_{XY}=K_{YX}=3$. Тогда
+
+$$
+\mu(y)=1+\frac34(y-2),\qquad \Delta=9-\frac{3\cdot3}{4}=\frac{27}{4}.
+$$
+
+При $y=6$ получаем $\mu(6)=4$. **Ответ:** $X\mid Y=6\sim N(4,27/4)$, $\hat X=4$ при данном наблюдении, минимальная условная среднеквадратическая ошибка $27/4$ (в этом гауссовском случае она совпадает с безусловной).
+
+### Задание 2. Наблюдение с ненулевым средним шума
+
+Пусть $X\sim N(2,9)$, $\varepsilon\sim N(-1,4)$, $X$ и $\varepsilon$ независимы, $Y=X+\varepsilon$. Найти $\hat X$, $\hat Y$ и среднеквадратические ошибки обеих оценок.
+
+**Решение.** $m_Y=2-1=1$, $D_Y=9+4=13$, $K_{XY}=9$.
+
+$$
+\hat X=2+\frac9{13}(Y-1),\qquad \hat Y=X-1.
+$$
+
+$$
+M[(X-\hat X)^2]=9-\frac{81}{13}=\frac{36}{13},\qquad M[(Y-\hat Y)^2]=4.
+$$
+
+### Задание 3. Несколько наблюдений с разной точностью
+
+Пусть $X\sim N(0,2)$, $Y_1=X+\varepsilon_1$, $Y_2=X+\varepsilon_2$, где $\varepsilon_1\sim N(0,1)$, $\varepsilon_2\sim N(0,4)$; все три исходные величины совместно независимы. Найти оптимальную оценку $X$.
+
+**Решение.** $m_X=0$, $m_Y=(0,0)^T$,
+
+$$
+K_{XY}=(2\;2),\qquad K_Y=\begin{pmatrix}3&2\\2&6\end{pmatrix},\qquad K_Y^{-1}=\frac1{14}\begin{pmatrix}6&-2\\-2&3\end{pmatrix}.
+$$
+
+$$
+K_{XY}K_Y^{-1}=\frac1{14}(8\;2)=\left(\frac47\;\frac17\right).
+$$
+
+Поэтому $\boxed{\hat X=(4Y_1+Y_2)/7}$. Ошибка равна $2-(4/7\;1/7)(2\;2)^T=4/7$. Первое наблюдение получает больший вес, поскольку дисперсия его ошибки меньше.
+
+### Задание 4. Характеристическая функция с ненулевым средним
+
+Пусть $Z=(X,Y)^T$ имеет характеристическую функцию
+
+$$
+\psi_Z(\lambda_1,\lambda_2)=\exp\left\{i(2\lambda_1-\lambda_2)-\frac12(4\lambda_1^2+2\lambda_1\lambda_2+3\lambda_2^2)\right\}.
+$$
+
+Найти $M[(X-Y)^2]$.
+
+**Решение.** Сравнивая линейную и квадратичную части показателя, получаем
+
+$$
+m=\begin{pmatrix}2\\-1\end{pmatrix},\qquad K=\begin{pmatrix}4&1\\1&3\end{pmatrix}.
+$$
+
+Тогда $M[X-Y]=2-(-1)=3$, $D[X-Y]=4+3-2\cdot1=5$. Следовательно,
+
+$$
+\boxed{M[(X-Y)^2]=5+3^2=14.}
+$$
+
+## Основные формулы
+
+Для совместно гауссовских $X,Y$ и обратимой $K_Y$:
+
+$$
+\begin{aligned}
+\mu(y)&=m_X+K_{XY}K_Y^{-1}(y-m_Y),\\
+\Delta&=K_X-K_{XY}K_Y^{-1}K_{YX},\\
+\operatorname{Law}(X\mid Y=y)&=N(\mu(y),\Delta),\\
+\hat X&=\mu(Y),\\
+M[\|X-\hat X\|^2]&=\operatorname{tr}\Delta.
+\end{aligned}
+$$
+
+Для произвольных случайных величин с конечными вторыми моментами:
+
+$$
+\begin{aligned}
+\operatorname{cov}(X,Y)&=M[(X-m_X)(Y-m_Y)],\\
+M[X^2]&=D[X]+M^2[X],\\
+M[XY]&=\operatorname{cov}(X,Y)+M[X]M[Y],\\
+D[X+Y]&=D[X]+D[Y]+2\operatorname{cov}(X,Y).
+\end{aligned}
+$$
+
+Характеристическая функция гауссовского вектора:
+
+$$
+\psi_Z(\lambda)=\exp\left\{i\lambda^Tm-\frac12\lambda^TK\lambda\right\}.
+$$
