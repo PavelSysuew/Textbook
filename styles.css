@@ -78,7 +78,7 @@
   --book-radius: 4px;
   --header-height: 64px;
   --sidebar-width: 248px;
-  --outline-width: 220px;
+  --outline-width: clamp(260px, 19vw, 380px);
   --column-gap: clamp(24px, 2.4vw, 36px);
   --scrim: rgb(28 34 48 / 40%);
   --paper: #fff;
