@@ -204,6 +204,8 @@ def render_doc(page: dict, idx: int) -> None:
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Sysuew — электронный университетский учебник">
 <title>{html.escape(title)} · Sysuew</title>
+<link rel="icon" href="{prefix}favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="stylesheet" href="{prefix}styles.css">
 <script>try{{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}}catch(e){{}}</script>
 </head>
@@ -253,6 +255,8 @@ def main():
         raise SystemExit('Необходим Pandoc: sudo apt install pandoc')
     OUT.mkdir(exist_ok=True)
     shutil.copy2(ROOT/'styles.css',OUT/'styles.css')
+    for icon in ('favicon.png', 'favicon.svg'):
+        shutil.copy2(ROOT/'assets'/icon, OUT/icon)
     (OUT/'assets').mkdir(exist_ok=True)
     shutil.copytree(ROOT/'assets'/'fonts', OUT/'assets'/'fonts', dirs_exist_ok=True)
     for subject in MANIFEST['subjects']:
