@@ -76,7 +76,7 @@ def take_manual_toc(fragment: str) -> tuple[str, str, str]:
     must not be shown a second time in the article body.
     """
     pattern = re.compile(
-        r'<h2\s+id="(?P<id>[^"]+)"[^>]*>\s*Содержание\s*</h2>\s*'
+        r'<h2\b[^>]*\sid="(?P<id>[^"]+)"[^>]*>\s*Содержание\s*</h2>\s*'
         r'(?P<body>.*?)(?=<h[12]\b)',
         flags=re.S | re.I,
     )
