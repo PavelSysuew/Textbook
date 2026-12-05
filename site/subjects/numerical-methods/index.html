@@ -8,54 +8,69 @@
 <script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
 <div class="shell">
-<aside class="sidebar" id="sidebar" aria-label="Навигация по книге">
- <a class="brand" href="../../index.html"><span class="brand-icon">S<span>Y</span></span><span class="brand-copy">SYSUEW<small>ЛИЧНАЯ БИБЛИОТЕКА</small></span></a>
- <div class="sidebar-search"><div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по книге" placeholder="Поиск по учебнику…"><kbd>/</kbd></div><div id="search-results" aria-live="polite"></div></div>
- <nav class="book-nav"><a class="nav-home " href="../../index.html"><span class="home-glyph">⌂</span> Главная страница</a>
-<div class="sidebar-caption">Дисциплины</div>
-<details class="subject-nav tone-numerical" open>
-<summary><span class="mini-symbol">∑</span><span class="nav-subject-title">Численные методы<small>1 лекц.</small></span><span class="expand-indicator">⌄</span></summary>
-<div class="subject-chapters">
-<a class="chapter-link active" href="../../subjects/numerical-methods/index.html">О разделе</a>
-<a class="chapter-link" href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a>
-</div></details>
-<details class="subject-nav tone-probability">
-<summary><span class="mini-symbol">Ω</span><span class="nav-subject-title">ТВиМС<small>1 лекц.</small></span><span class="expand-indicator">⌄</span></summary>
-<div class="subject-chapters">
-<a class="chapter-link" href="../../subjects/probability-statistics/index.html">О разделе</a>
-<a class="chapter-link" href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a>
-</div></details>
-<details class="subject-nav tone-cryptography">
-<summary><span class="mini-symbol">⊕</span><span class="nav-subject-title">Криптография<small>0 лекц.</small></span><span class="expand-indicator">⌄</span></summary>
-<div class="subject-chapters">
-<a class="chapter-link" href="../../subjects/cryptography/index.html">О разделе</a>
-</div></details>
-<details class="subject-nav tone-ml">
-<summary><span class="mini-symbol">◇</span><span class="nav-subject-title">Машинное обучение<small>3 лекц.</small></span><span class="expand-indicator">⌄</span></summary>
-<div class="subject-chapters">
-<a class="chapter-link" href="../../subjects/machine-learning/index.html">О разделе</a>
-<a class="chapter-link" href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a>
-<a class="chapter-link" href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a>
-<a class="chapter-link" href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a>
-</div></details>
-<details class="subject-nav tone-db">
-<summary><span class="mini-symbol">▤</span><span class="nav-subject-title">Базы данных<small>0 лекц.</small></span><span class="expand-indicator">⌄</span></summary>
-<div class="subject-chapters">
-<a class="chapter-link" href="../../subjects/databases/index.html">О разделе</a>
-</div></details>
-<details class="subject-nav tone-graphics">
-<summary><span class="mini-symbol">⬡</span><span class="nav-subject-title">Компьютерная графика<small>0 лекц.</small></span><span class="expand-indicator">⌄</span></summary>
-<div class="subject-chapters">
-<a class="chapter-link" href="../../subjects/computer-graphics/index.html">О разделе</a>
-</div></details></nav>
- <div class="sidebar-footer"><span class="online-indicator"></span> Электронный учебник <small>6 дисциплин · единый поиск</small></div>
-</aside>
-<div id="scrim" class="scrim" aria-hidden="true"></div>
-<div class="workspace">
- <header class="topbar"><div class="header-left"><button class="mobile-menu" id="menu-btn" aria-label="Открыть меню">☰</button><a href="../../index.html" class="breadcrumb-root">Учебник</a><span class="crumb-sep">/</span><span class="breadcrumb-current">Численные методы</span></div><div class="header-right"><span class="header-capsule">Численные методы</span><button id="theme-btn" class="theme-toggle" title="Сменить тему" aria-label="Сменить тему"><span class="theme-icon">◐</span><span class="theme-label">Тема</span></button></div></header>
- <main class="content-wrap"><div class="article-top"><span class="overline">ЧИСЛЕННЫЕ МЕТОДЫ</span><span class="page-index">02 / 12</span></div><article class="content"><h1 class="lecture-title" id="численные-методы">Численные методы</h1><details class="page-toc"><summary><span class="toc-summary-title"><span class="toc-summary-icon" aria-hidden="true">≡</span>На этой странице</span><span class="toc-summary-meta">2 раздела <span class="toc-chevron" aria-hidden="true">⌄</span></span></summary><nav class="toc-links" aria-label="Разделы страницы"><a class="toc-link toc-level-2" href="#содержание-тома">Содержание тома</a>
-<a class="toc-link toc-level-2" href="#как-устроен-конспект">Как устроен конспект</a></nav></details><div class="subject-banner">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav" open>
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html" aria-current="page">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <span aria-current="page">Численные методы</span></nav>
+<header class="chapter-header"><h1 id="численные-методы">Численные методы</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#содержание-тома">Содержание тома</a></li><li class="toc-level-2"><a href="#как-устроен-конспект">Как устроен конспект</a></li></ul></nav></details>
+   <div class="reading-body">
+    <div class="subject-banner">
 <span class="eyebrow">ТОМ I · МАТЕМАТИКА И ЧИСЛЕННЫЕ АЛГОРИТМЫ</span>
 <p>
 Подробный теоретический конспект по методу Гаусса и методу простых итераций. <strong>Порядок изложения и обозначения преподавателя сохранены</strong>; промежуточные выкладки подробно раскрыты.
@@ -74,8 +89,12 @@
 <p><strong>Границы точности.</strong> Рукопись местами неоднозначна, поэтому восстановленные фразы не претендуют на буквальное совпадение с каждым словом преподавателя. Но основные обозначения, темы, формулы и их логика сохранены, а дополнительные выводы явно отделены от исходного курса.</p>
 </div>
 <p><strong>Практикума, программ и лабораторных работ в этом издании нет:</strong> книга предназначена для подробного изучения теории.</p>
-</article><nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../index.html"><span>← Предыдущая</span><strong>Главная</strong></a><a class="pager-next" href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html"><span>Следующая →</span><strong>Лекция 1. Метод Гаусса и метод простых итераций</strong></a></nav><footer class="footnote">Sysuew · Шесть дисциплин в одной книге · HTML из Markdown + LaTeX</footer></main>
-</div></div>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../index.html"><span>← Предыдущая</span><strong>Главная</strong></a><a class="pager-next" href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html"><span>Следующая →</span><strong>Лекция 1. Метод Гаусса и метод простых итераций</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
 <script>window.UNIBOOK_PREFIX="../../";</script>
 <script src="../../assets/search-data.js"></script>
 <script src="../../assets/book.js"></script>

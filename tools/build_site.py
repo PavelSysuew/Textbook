@@ -7,7 +7,6 @@ from __future__ import annotations
 
 import html
 import json
-import posixpath
 import re
 import shutil
 import subprocess
@@ -54,27 +53,22 @@ def plain_text(source: str) -> str:
 
 
 def nav_html(current: dict, prefix: str) -> str:
-    parts = [f'<a class="nav-home {"active" if current["file"] == "index.qmd" else ""}" href="{prefix}index.html"><span class="home-glyph">⌂</span> Главная страница</a>',
-             '<div class="sidebar-caption">Дисциплины</div>']
+    parts = ['<div class="sidebar-caption">Дисциплины</div>']
     for subject in MANIFEST['subjects']:
-        this_subject = current.get('subject') == subject['id']
-        pages = subject['pages']
-        open_attr = ' open' if this_subject else ''
-        parts.append(f'<details class="subject-nav tone-{html.escape(subject["tone"])}"{open_attr}>')
-        parts.append(f'<summary><span class="mini-symbol">{html.escape(subject["symbol"])}</span>'
-                     f'<span class="nav-subject-title">{html.escape(subject["title"])}'
-                     f'<small>{len([p for p in pages if p["label"]=="Лекция"])} лекц.</small></span>'
-                     '<span class="expand-indicator">⌄</span></summary>')
-        parts.append('<div class="subject-chapters">')
-        entries = [{'file':subject['index'],'title':'О разделе'},*pages]
-        for page in entries:
-            active = ' active' if current['file'] == page['file'] else ''
-            parts.append(f'<a class="chapter-link{active}" href="{prefix}{page_path(page["file"])}">{html.escape(page["title"])}</a>')
-        parts.append('</div></details>')
+        open_attr = ' open' if current.get('subject') == subject['id'] else ''
+        parts.append(f'<details class="subject-nav"{open_attr}>')
+        parts.append(f'<summary>{html.escape(subject["title"])}</summary>')
+        parts.append('<ul class="subject-chapters">')
+        entries = [{'file': subject['index'], 'title': 'О разделе'}, *subject['pages']]
+        for entry in entries:
+            active = ' aria-current="page"' if current['file'] == entry['file'] else ''
+            href = html.escape(prefix + page_path(entry['file']), quote=True)
+            parts.append(f'<li><a href="{href}"{active}>{html.escape(entry["title"])}</a></li>')
+        parts.append('</ul></details>')
     return '\n'.join(parts)
 
 
-def take_manual_toc(fragment: str) -> tuple[str, str]:
+def take_manual_toc(fragment: str) -> tuple[str, str, str]:
     """Move a leading Markdown section named «Содержание» into the page TOC.
 
     Some supplied lectures contain a carefully prepared, deeply nested outline.
@@ -82,56 +76,40 @@ def take_manual_toc(fragment: str) -> tuple[str, str]:
     must not be shown a second time in the article body.
     """
     pattern = re.compile(
-        r'<h2\s+id="[^"]+"[^>]*>\s*Содержание\s*</h2>\s*'
+        r'<h2\s+id="(?P<id>[^"]+)"[^>]*>\s*Содержание\s*</h2>\s*'
         r'(?P<body>.*?)(?=<h[12]\b)',
         flags=re.S | re.I,
     )
     match = pattern.search(fragment)
     if not match or 'href="#' not in match.group('body'):
-        return '', fragment
+        return '', '', fragment
     outline = match.group('body').strip()
-    outline = re.sub(r'<annotation\b[^>]*>.*?</annotation>', '', outline, flags=re.S)
-    outline = re.sub(r'<ol\b', '<ol class="toc-tree"', outline, count=1)
     fragment = fragment[:match.start()] + fragment[match.end():]
-    return outline, fragment.lstrip()
+    return outline, match.group('id'), fragment.lstrip()
 
 
-def plural_ru(number: int, forms: tuple[str, str, str]) -> str:
-    remainder100 = number % 100
-    remainder10 = number % 10
-    if 11 <= remainder100 <= 14:
-        return forms[2]
-    if remainder10 == 1:
-        return forms[0]
-    if 2 <= remainder10 <= 4:
-        return forms[1]
-    return forms[2]
+def number_label(markup: str, paragraph: bool = False) -> str:
+    def wrap(match):
+        symbol = '<span aria-hidden="true">§ </span>' if paragraph and not match[1].startswith('§') else ''
+        return f'<span class="section-number">{symbol}{match[1]}</span>{match[2]}'
+
+    return re.sub(r'^((?:§\s*)?\d+(?:\.\d+)*\.?)(\s+)', wrap, markup, count=1)
 
 
-def make_toc(fragment: str, manual_outline: str = '') -> str:
-    if manual_outline:
-        item_count = len(re.findall(r'<a\s+href="#', manual_outline))
-        item_label = plural_ru(item_count, ('тема', 'темы', 'тем'))
-        return (f'<details class="page-toc"><summary><span class="toc-summary-title">'
-                f'<span class="toc-summary-icon" aria-hidden="true">≡</span>На этой странице</span>'
-                f'<span class="toc-summary-meta">{item_count} {item_label} <span class="toc-chevron" aria-hidden="true">⌄</span></span>'
-                f'</summary><nav class="toc-outline" aria-label="Разделы страницы">{manual_outline}</nav></details>')
-    matches = re.findall(r'<h([23])\s+id="([^"]+)"[^>]*>(.*?)</h\1>', fragment, flags=re.S)
-    links=[]
-    for level, id_, raw in matches:
-        # MathML contains both a presentation and a LaTeX annotation. Keeping
-        # both makes formulas appear twice in the generated table of contents.
-        raw=re.sub(r'<annotation\b[^>]*>.*?</annotation>', '', raw, flags=re.S)
-        txt=re.sub(r'<[^>]+>','',raw)
-        txt=html.unescape(txt).strip()
-        if not txt: continue
-        links.append(f'<a class="toc-link toc-level-{level}" href="#{html.escape(id_,quote=True)}">{html.escape(txt)}</a>')
-    if len(links)<2: return ''
-    section_label = plural_ru(len(links), ('раздел', 'раздела', 'разделов'))
-    return (f'<details class="page-toc"><summary><span class="toc-summary-title">'
-            f'<span class="toc-summary-icon" aria-hidden="true">≡</span>На этой странице</span>'
-            f'<span class="toc-summary-meta">{len(links)} {section_label} <span class="toc-chevron" aria-hidden="true">⌄</span></span>'
-            f'</summary><nav class="toc-links" aria-label="Разделы страницы">'+'\n'.join(links)+'</nav></details>')
+def make_toc(fragment: str, manual_outline: str, outline_id: str) -> str:
+    outline = manual_outline
+    if not outline:
+        matches = re.findall(r'<h([234])\s+id="([^"]+)"[^>]*>(.*?)</h\1>', fragment, flags=re.S)
+        if len(matches) < 2:
+            return ''
+        links = []
+        for level, anchor, label in matches:
+            label = re.sub(r'</?a\b[^>]*>|\s+id="[^"]*"', '', label)
+            links.append(f'<li class="toc-level-{level}"><a href="#{anchor}">{number_label(label)}</a></li>')
+        outline = f'<ul class="toc-links">{"".join(links)}</ul>'
+    details_id = f' id="{outline_id}"' if outline_id else ''
+    return (f'<details class="page-toc"{details_id} open><summary>На этой странице</summary>'
+            f'<nav aria-label="Разделы страницы">{outline}</nav></details>')
 
 
 def metadata_title(filepath: Path, fallback: str) -> str:
@@ -143,13 +121,12 @@ def metadata_title(filepath: Path, fallback: str) -> str:
     return title.group(1).strip() if title else fallback
 
 
-def prepare_article(fragment: str, title: str, is_lecture: bool) -> tuple[str, str]:
+def prepare_article(fragment: str, title: str, is_lecture: bool) -> tuple[str, str, str]:
     """Ensure lectures have one visible title, followed by one page outline."""
     if is_lecture and not re.search(r'<h1\b', fragment):
         fragment = f'<h1 class="lecture-title">{html.escape(title)}</h1>\n' + fragment
-    fragment = re.sub(r'<h1\b(?![^>]*\bclass=)', '<h1 class="lecture-title"', fragment, count=1)
-    manual_outline, fragment = take_manual_toc(fragment)
-    toc = make_toc(fragment, manual_outline)
+    manual_outline, outline_id, fragment = take_manual_toc(fragment)
+    toc = make_toc(fragment, manual_outline, outline_id)
 
     # The page title belongs before its outline. Pandoc otherwise leaves it in
     # the body, while the generator prepends the TOC above it.
@@ -158,7 +135,40 @@ def prepare_article(fragment: str, title: str, is_lecture: bool) -> tuple[str, s
     if h1:
         heading = h1.group(1)
         fragment = fragment[h1.end():]
-    return heading + toc, fragment
+        if is_lecture:
+            heading = re.sub(r'^(<h1\b[^>]*>)((?:Лекция|Тема)\s+\d+\.?)(\s+)',
+                             r'\1<span class="chapter-kicker">\2</span>\3', heading, flags=re.I)
+        heading = f'<header class="chapter-header">{heading}</header>'
+    if is_lecture:
+        fragment = re.sub(r'(<h([23])\b[^>]*>)(.*?)(</h\2>)',
+                          lambda m: m[1] + number_label(m[3], m[2] == '2') + m[4],
+                          fragment, flags=re.S)
+    return heading, toc, fragment
+
+
+def format_reading_content(fragment: str) -> str:
+    # Pandoc emits native MathML. Give wide expressions and tables their own scroll area.
+    fragment = re.sub(r'(<math\b[^>]*\bdisplay="block"[^>]*>.*?</math>)',
+                      r'<span class="math-scroll">\1</span>', fragment, flags=re.S)
+    fragment = re.sub(r'(<table\b[^>]*>.*?</table>)',
+                      r'<div class="table-scroll">\1</div>', fragment, flags=re.S)
+    # Plain Pandoc carries the authored callout title as an attribute.
+    return re.sub(r'(<div class="[^"]*\bcallout-[\w-]+[^"]*"[^>]*\btitle="([^"]+)"[^>]*>)(?!\s*<div class="callout-)',
+                  r'\1<div class="book-block__header">\2</div>', fragment)
+
+
+def catalog_html() -> str:
+    entries = []
+    for subject in MANIFEST['subjects']:
+        href = html.escape(page_path(subject['index']), quote=True)
+        title = html.escape(subject['title'])
+        lectures = ''.join(
+            f'<li><a href="{html.escape(page_path(page["file"]), quote=True)}">{html.escape(page["title"])}</a></li>'
+            for page in subject['pages']
+        )
+        nested = f'<ul>{lectures}</ul>' if lectures else ''
+        entries.append(f'<li><a href="{href}">{title}</a>{nested}</li>')
+    return f'<ol class="catalog-list">{"".join(entries)}</ol>'
 
 
 def rewrite_qmd_links(fragment: str) -> str:
@@ -175,15 +185,19 @@ def render_doc(page: dict, idx: int) -> None:
     filepath = ROOT/qmd
     main = rewrite_qmd_links(pandoc_html(filepath))
     page_heading = metadata_title(filepath, title)
-    article_header, main = prepare_article(main, page_heading, page.get('label') == 'Лекция')
+    article_header, toc, main = prepare_article(main, page_heading, page.get('label') == 'Лекция')
     if qmd == 'index.qmd':
-        article_header = ''
+        main = re.sub(r'<div id="book-catalog">.*?</div>', catalog_html(), main, count=1, flags=re.S)
+        toc = ''
+    main = format_reading_content(main)
     subject = next((s for s in MANIFEST['subjects'] if s['id'] == page['subject']),None)
     subject_link = f'<a href="{prefix}{page_path(subject["index"])}">{html.escape(subject["title"])}</a> <span class="crumb-sep">/</span> ' if subject and page['file'] != subject['index'] else ''
     prev = PAGES[idx-1] if idx else None
     nxt = PAGES[idx+1] if idx<len(PAGES)-1 else None
     prev_link = (f'<a class="pager-prev" href="{prefix}{page_path(prev["file"])}"><span>← Предыдущая</span><strong>{html.escape(prev["title"])}</strong></a>' if prev else '<div></div>')
     next_link = (f'<a class="pager-next" href="{prefix}{page_path(nxt["file"])}"><span>Следующая →</span><strong>{html.escape(nxt["title"])}</strong></a>' if nxt else '<div></div>')
+    layout_class = ' has-toc' if toc else ''
+    page_class = ' home-page' if qmd == 'index.qmd' else ''
     result = f'''<!DOCTYPE html>
 <html lang="ru" data-theme="light">
 <head>
@@ -194,23 +208,44 @@ def render_doc(page: dict, idx: int) -> None:
 <script>try{{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}}catch(e){{}}</script>
 </head>
 <body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="{prefix}index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="{prefix}index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
 <div class="shell">
-<aside class="sidebar" id="sidebar" aria-label="Навигация по книге">
- <a class="brand" href="{prefix}index.html"><span class="brand-icon">S<span>Y</span></span><span class="brand-copy">SYSUEW<small>ЛИЧНАЯ БИБЛИОТЕКА</small></span></a>
- <div class="sidebar-search"><div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по книге" placeholder="Поиск по учебнику…"><kbd>/</kbd></div><div id="search-results" aria-live="polite"></div></div>
- <nav class="book-nav">{nav_html(page,prefix)}</nav>
- <div class="sidebar-footer"><span class="online-indicator"></span> Электронный учебник <small>6 дисциплин · единый поиск</small></div>
-</aside>
-<div id="scrim" class="scrim" aria-hidden="true"></div>
-<div class="workspace">
- <header class="topbar"><div class="header-left"><button class="mobile-menu" id="menu-btn" aria-label="Открыть меню">☰</button><a href="{prefix}index.html" class="breadcrumb-root">Учебник</a><span class="crumb-sep">/</span>{subject_link}<span class="breadcrumb-current">{html.escape('Каталог дисциплин' if not subject else title)}</span></div><div class="header-right"><span class="header-capsule">{html.escape(cat)}</span><button id="theme-btn" class="theme-toggle" title="Сменить тему" aria-label="Сменить тему"><span class="theme-icon">◐</span><span class="theme-label">Тема</span></button></div></header>
- <main class="content-wrap"><div class="article-top"><span class="overline">{html.escape(cat.upper())}</span><span class="page-index">{idx+1:02d} / {len(PAGES):02d}</span></div><article class="content">{article_header}{main}</article><nav class="page-pager" aria-label="Навигация по страницам">{prev_link}{next_link}</nav><footer class="footnote">Sysuew · Шесть дисциплин в одной книге · HTML из Markdown + LaTeX</footer></main>
-</div></div>
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции">{nav_html(page,prefix)}</nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap{layout_class}{page_class}" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+{f'<nav class="breadcrumb" aria-label="Путь к странице"><a href="{prefix}index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> {subject_link}<span aria-current="page">{html.escape(title)}</span></nav>' if subject else ''}
+{article_header}
+   </div>
+{toc}
+   <div class="reading-body">
+    {main}
+    <nav class="page-pager" aria-label="Навигация по страницам">{prev_link}{next_link}</nav>
+   </div>
+  </article>
+ </main>
+</div>
 <script>window.UNIBOOK_PREFIX={json.dumps(prefix)};</script>
 <script src="{prefix}assets/search-data.js"></script>
 <script src="{prefix}assets/book.js"></script>
 </body></html>'''
-    target.write_text(result,encoding='utf8')
+    target.write_text(result, encoding='utf8')
 
 
 def main():
@@ -219,6 +254,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     shutil.copy2(ROOT/'styles.css',OUT/'styles.css')
     (OUT/'assets').mkdir(exist_ok=True)
+    shutil.copytree(ROOT/'assets'/'fonts', OUT/'assets'/'fonts', dirs_exist_ok=True)
     for subject in MANIFEST['subjects']:
         src=ROOT/'subjects'/subject['id']/'assets'
         if src.exists():
