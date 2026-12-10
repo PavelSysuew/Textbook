@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sysuew — электронный университетский учебник">
+<title>Части речи и связность текста · Sysuew</title>
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="../../styles.css">
+<script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
+<div class="shell">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav">
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-02-normal-correlation.html">Лекция 2. Нормальная корреляция</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-01-multivariate-normal.html">Практическое занятие 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-02-conditional-distribution.html">Практическое занятие 2. Условное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav" open>
+<summary>Русский язык</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/russian-language/index.html">О разделе</a></li>
+<li><a href="../../subjects/russian-language/01-quick-check.html">Быстрая проверка текста</a></li>
+<li><a href="../../subjects/russian-language/02-word-stress.html">Ударение</a></li>
+<li><a href="../../subjects/russian-language/03-word-choice.html">Точное употребление слов</a></li>
+<li><a href="../../subjects/russian-language/04-word-forms.html">Грамматические формы слов</a></li>
+<li><a href="../../subjects/russian-language/05-syntax-and-government.html">Сочетаемость и построение предложений</a></li>
+<li><a href="../../subjects/russian-language/06-roots.html">Гласные и согласные в корне</a></li>
+<li><a href="../../subjects/russian-language/07-prefixes.html">Приставки, Ъ и Ь</a></li>
+<li><a href="../../subjects/russian-language/08-suffixes-and-endings.html">Суффиксы и окончания</a></li>
+<li><a href="../../subjects/russian-language/09-ne-and-ni.html">НЕ и НИ</a></li>
+<li><a href="../../subjects/russian-language/10-word-spelling.html">Слитно, раздельно или через дефис</a></li>
+<li><a href="../../subjects/russian-language/11-n-and-nn.html">Н и НН</a></li>
+<li><a href="../../subjects/russian-language/12-punctuation.html">Пунктуация в повседневном письме</a></li>
+<li><a href="../../subjects/russian-language/13-parts-of-speech.html" aria-current="page">Части речи и связность текста</a></li>
+<li><a href="../../subjects/russian-language/14-styles-and-text-types.html">Стили и типы речи</a></li>
+<li><a href="../../subjects/russian-language/15-expressive-language.html">Выразительность речи</a></li>
+<li><a href="../../subjects/russian-language/16-spelling-dictionary.html">Орфографический словарь</a></li>
+<li><a href="../../subjects/russian-language/17-references.html">Источники и проверка нормы</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../../subjects/russian-language/index.html">Русский язык</a> <span class="crumb-sep">/</span> <span aria-current="page">Части речи и связность текста</span></nav>
+<header class="chapter-header"><h1 class="lecture-title">Части речи и связность текста</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#союзы">Союзы</a></li><li class="toc-level-2"><a href="#частицы-1">Частицы</a></li><li class="toc-level-2"><a href="#предлоги">Предлоги</a></li><li class="toc-level-2"><a href="#местоимения">Местоимения</a></li><li class="toc-level-2"><a href="#наречия-3">Наречия</a></li></ul></nav></details>
+   <div class="reading-body">
+    <p>Грамматический справочник для чтения и редактирования.</p>
+<h2 id="союзы">Союзы</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Тип</strong></th>
+<th style="text-align: left;"><strong>Разновидность</strong></th>
+<th style="text-align: left;"><strong>Примеры</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Сочинительные</td>
+<td style="text-align: left;">Соединительные</td>
+<td style="text-align: left;">и, да (= и), ни… ни, не только… но и, как… так и</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Сочинительные</td>
+<td style="text-align: left;">Противительные</td>
+<td style="text-align: left;">а, но, зато, однако, да (= но), же</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Сочинительные</td>
+<td style="text-align: left;">Разделительные</td>
+<td style="text-align: left;">или, либо, то… то, не то… не то</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Сочинительные</td>
+<td style="text-align: left;">Присоединительные и пояснительные</td>
+<td style="text-align: left;">да и, также, тоже; то есть, а именно</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Временные</td>
+<td style="text-align: left;">когда, пока, едва, как только</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Причинные</td>
+<td style="text-align: left;">потому что, так как, поскольку, ибо, вследствие того что</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Целевые</td>
+<td style="text-align: left;">чтобы, для того чтобы, с тем чтобы, дабы</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Условные</td>
+<td style="text-align: left;">если, раз, ежели, коли</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Уступительные</td>
+<td style="text-align: left;">хотя, несмотря на то что, пусть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Сравнительные</td>
+<td style="text-align: left;">как, словно, будто, точно, как будто</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Следствия</td>
+<td style="text-align: left;">так что</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Подчинительные</td>
+<td style="text-align: left;">Изъяснительные</td>
+<td style="text-align: left;">что, чтобы, будто</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="частицы-1">Частицы</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Разряд</strong></th>
+<th style="text-align: left;"><strong>Примеры</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Указательные</td>
+<td style="text-align: left;">вот, вон, это</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Уточняющие</td>
+<td style="text-align: left;">именно, как раз, точно</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ограничительные</td>
+<td style="text-align: left;">только, лишь, всего, хотя бы</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Усилительные</td>
+<td style="text-align: left;">даже, ведь, уж, всё-таки, же, ни</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Вопросительные</td>
+<td style="text-align: left;">ли, разве, неужели, что ли</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Восклицательные</td>
+<td style="text-align: left;">как, что за</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Утвердительные</td>
+<td style="text-align: left;">да, ага, точно</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Отрицательные</td>
+<td style="text-align: left;">не, ни</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Формообразующие</td>
+<td style="text-align: left;">бы, б; пусть, пускай, давай, да</td>
+</tr>
+</tbody>
+</table></div>
+<p>Слова более, менее, самый участвуют в образовании составных степеней сравнения.</p>
+<h2 id="предлоги">Предлоги</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Значение</strong></th>
+<th style="text-align: left;"><strong>Производные</strong></th>
+<th style="text-align: left;"><strong>Непроизводные</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Значение предлогов</td>
+<td style="text-align: left;">производные</td>
+<td style="text-align: left;">непроизводные</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">пространственные</td>
+<td style="text-align: left;">Около = возле = вблизи; вокруг; между; со стороны</td>
+<td style="text-align: left;">В; на; под; к; у; над; из-за; из-под</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">временные</td>
+<td style="text-align: left;">Перед; спустя; в течение = в продолжение; на протяжении</td>
+<td style="text-align: left;">Через; к; до; с</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">причинные</td>
+<td style="text-align: left;">Благодаря; вследствие; ввиду; по причине</td>
+<td style="text-align: left;">По; от; за; из-за</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">целевые</td>
+<td style="text-align: left;">Ради; в целях</td>
+<td style="text-align: left;">Для; на</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">образа действия</td>
+<td style="text-align: left;">Наперекор; навстречу</td>
+<td style="text-align: left;">С; без; в; по</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">дополнительные</td>
+<td style="text-align: left;">Насчёт; согласно; вместо; наподобие</td>
+<td style="text-align: left;">О; об; про; с; по</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">уступительные</td>
+<td style="text-align: left;">Несмотря на; невзирая на; вопреки</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="местоимения">Местоимения</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Разряд</strong></th>
+<th style="text-align: left;"><strong>Примеры</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">личные</td>
+<td style="text-align: left;">Я; мы; ты; вы; он; она; оно; они</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">возвратное</td>
+<td style="text-align: left;">себя</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">притяжательные</td>
+<td style="text-align: left;">Мой; твой; наш; ваш; свой</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">указательные</td>
+<td style="text-align: left;">Тот; этот; такой; таков; столько; (устаревшие: сей; оный; экий; эдакий)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">определительные</td>
+<td style="text-align: left;">Сам; самый; весь; всякий; каждый; иной</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">вопросительно-относительные</td>
+<td style="text-align: left;">Кто; что; какой; который; чей; сколько</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">отрицательные</td>
+<td style="text-align: left;">Никто; ничто; никакой; ничей; нисколько; некого; нечего</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">неопределённые</td>
+<td style="text-align: left;">Некто; нечто; некоторый; несколько; некий; кто-то; что-то; какой-либо; кое-чей; сколько-нибудь</td>
+</tr>
+</tbody>
+</table></div>
+<p>Дополнительно: вопросительно-относительные — каков; определительные — другой, любой; притяжательные — его, её, их.</p>
+<h2 id="наречия-3">Наречия</h2>
+<div class="table-scroll"><table style="width:99%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 35%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Разряд</strong></th>
+<th style="text-align: left;"><strong>Вопрос</strong></th>
+<th style="text-align: left;"><strong>Примеры</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Наречия<br />
+образа<br />
+действия</td>
+<td style="text-align: left;">Как?<br />
+Каким образом?</td>
+<td style="text-align: left;">медленно, хорошо,<br />
+по-домашнему, по-приятельски, аккуратно, ничко́м, на́взничь, ра́зом, вплотну́ю, втайне,<br />
+напряму́ю</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Наречия<br />
+времени</td>
+<td style="text-align: left;">Когда?<br />
+С каких пор? До каких пор? Как долго?</td>
+<td style="text-align: left;">вчера, вечером, накануне, сейчас, неда́вно, весной, поздно, ночью, когда, теперь</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Наречия<br />
+места</td>
+<td style="text-align: left;">Где?<br />
+Куда?<br />
+Откуда?</td>
+<td style="text-align: left;">вблизи́, снизу, домой, нигде, слева, впереди́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Наречия<br />
+меры<br />
+и степени</td>
+<td style="text-align: left;">Сколько?<br />
+Как много? Во сколько раз? В какой степени? В какой мере?</td>
+<td style="text-align: left;">чрезвычайно, вчетверо́, вдвоём, весьма, сли́шком, вполне́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Наречия<br />
+причины</td>
+<td style="text-align: left;">Почему?</td>
+<td style="text-align: left;">сгоряча́, со́слепу, поневоле</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Наречия<br />
+цели</td>
+<td style="text-align: left;">Зачем?</td>
+<td style="text-align: left;">наро́чно, назло́</td>
+</tr>
+</tbody>
+</table></div>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../subjects/russian-language/12-punctuation.html"><span>← Предыдущая</span><strong>Пунктуация в повседневном письме</strong></a><a class="pager-next" href="../../subjects/russian-language/14-styles-and-text-types.html"><span>Следующая →</span><strong>Стили и типы речи</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
+<script>window.UNIBOOK_PREFIX="../../";</script>
+<script src="../../assets/search-data.js"></script>
+<script src="../../assets/book.js"></script>
+</body></html>

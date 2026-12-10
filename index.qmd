@@ -5,7 +5,7 @@ title: "Главная"
 <div class="book-cover">
 <p class="cover-kicker">Электронная тетрадь</p>
 <h1>Сысуева Павла</h1>
-<p class="cover-subtitle">Шесть дисциплин в одном электронном издании</p>
+<p class="cover-subtitle">Учебные материалы и справочники</p>
 <hr class="chapter-rule">
 <p>Лекции преподавателей, подробные математические выводы, исправленные формулы и пояснения.</p>
 </div>
@@ -20,5 +20,6 @@ title: "Главная"
 4. [Машинное обучение](subjects/machine-learning/index.qmd)
 5. [Базы данных](subjects/databases/index.qmd)
 6. [Компьютерная графика](subjects/computer-graphics/index.qmd)
+7. [Русский язык](subjects/russian-language/index.qmd)
 
 </div>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sysuew — электронный университетский учебник">
+<title>Стили и типы речи · Sysuew</title>
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="../../styles.css">
+<script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
+<div class="shell">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav">
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-02-normal-correlation.html">Лекция 2. Нормальная корреляция</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-01-multivariate-normal.html">Практическое занятие 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-02-conditional-distribution.html">Практическое занятие 2. Условное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav" open>
+<summary>Русский язык</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/russian-language/index.html">О разделе</a></li>
+<li><a href="../../subjects/russian-language/01-quick-check.html">Быстрая проверка текста</a></li>
+<li><a href="../../subjects/russian-language/02-word-stress.html">Ударение</a></li>
+<li><a href="../../subjects/russian-language/03-word-choice.html">Точное употребление слов</a></li>
+<li><a href="../../subjects/russian-language/04-word-forms.html">Грамматические формы слов</a></li>
+<li><a href="../../subjects/russian-language/05-syntax-and-government.html">Сочетаемость и построение предложений</a></li>
+<li><a href="../../subjects/russian-language/06-roots.html">Гласные и согласные в корне</a></li>
+<li><a href="../../subjects/russian-language/07-prefixes.html">Приставки, Ъ и Ь</a></li>
+<li><a href="../../subjects/russian-language/08-suffixes-and-endings.html">Суффиксы и окончания</a></li>
+<li><a href="../../subjects/russian-language/09-ne-and-ni.html">НЕ и НИ</a></li>
+<li><a href="../../subjects/russian-language/10-word-spelling.html">Слитно, раздельно или через дефис</a></li>
+<li><a href="../../subjects/russian-language/11-n-and-nn.html">Н и НН</a></li>
+<li><a href="../../subjects/russian-language/12-punctuation.html">Пунктуация в повседневном письме</a></li>
+<li><a href="../../subjects/russian-language/13-parts-of-speech.html">Части речи и связность текста</a></li>
+<li><a href="../../subjects/russian-language/14-styles-and-text-types.html" aria-current="page">Стили и типы речи</a></li>
+<li><a href="../../subjects/russian-language/15-expressive-language.html">Выразительность речи</a></li>
+<li><a href="../../subjects/russian-language/16-spelling-dictionary.html">Орфографический словарь</a></li>
+<li><a href="../../subjects/russian-language/17-references.html">Источники и проверка нормы</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../../subjects/russian-language/index.html">Русский язык</a> <span class="crumb-sep">/</span> <span aria-current="page">Стили и типы речи</span></nav>
+<header class="chapter-header"><h1 class="lecture-title">Стили и типы речи</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#функциональные-стили">Функциональные стили</a></li><li class="toc-level-2"><a href="#лексика-разных-стилей">Лексика разных стилей</a></li><li class="toc-level-2"><a href="#морфология">Морфология</a></li><li class="toc-level-2"><a href="#синтаксис">Синтаксис</a></li><li class="toc-level-2"><a href="#типы-речи">Типы речи</a></li><li class="toc-level-2"><a href="#деловая-переписка">Деловая переписка</a></li></ul></nav></details>
+   <div class="reading-body">
+    <p>Как выбирать форму высказывания в зависимости от цели и адресата.</p>
+<h2 id="функциональные-стили">Функциональные стили</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Стиль</strong></th>
+<th style="text-align: left;"><strong>Цель, сфера употребления</strong></th>
+<th style="text-align: left;"><strong>Основные особенности</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Разговорный</td>
+<td style="text-align: left;">Непринуждённое общение, обмен информацией в бытовой (неофициальной) обстановке.</td>
+<td style="text-align: left;">Неподготовленность, краткость, эмоциональность, образность. Преобладает устная форма общения.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Публицистический</td>
+<td style="text-align: left;">Воздействие на читателя (слушателя) и его убеждение для формирования какой-либо позиции; привлечение внимания к важному вопросу. Сфера применения – общественно-политическая жизнь (СМИ, митинги).</td>
+<td style="text-align: left;">Злободневность тематики, документальная точность (говорится о реальных, а не о вымышленных лицах, событиях), открытая оценочность и эмоциональность, призывность, прямое выражение позиции автора, полемичность, сочетание экспрессивности и стандарта.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Научный</td>
+<td style="text-align: left;">Сообщение объективной, проверенной учёными информации, научное объяснение, приведение доказательств и логически выстроенных выводов в научных трудах, учебниках.</td>
+<td style="text-align: left;">Строгая логичность, объективность, отсутствие эмоциональности. Преобладает письменная форма.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Официально-деловой</td>
+<td style="text-align: left;">Официальное сообщение, информирование. Сфера применения – законодательство, делопроизводство, административно-правовая деятельность</td>
+<td style="text-align: left;">Точность, стандартность, отсутствие эмоциональности и оценочности в любом качестве.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Художественный (язык художественной литературы)</td>
+<td style="text-align: left;">Создание живых образов, картин жизни (эстетическая функция) и воздействие на воображение, чувства, мысли читателя или слушателя. Применяется в художественной литературе.</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="лексика-разных-стилей">Лексика разных стилей</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Стиль</strong></th>
+<th style="text-align: left;"><strong>Лексика</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Разговорный</td>
+<td style="text-align: left;">Разговорная (обиходно-бытовая), в том числе эмоционально-оценочная и экспрессивная лексика и фразеология; предельная конкретность лексики. Слова с суффиксами субъективной оценки, с разговорной окраской</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Публицистический</td>
+<td style="text-align: left;">Сочетание книжной (высокой) и разговорной (сниженной) лексики; понятная всем терминология; общественно-политическая лексика и фразеология; активное использование неологизмов; эмоционально-оценочной лексики, крылатых слов; метафор, сравнений, аллегорий.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Научный</td>
+<td style="text-align: left;">Термины и профессиональная, книжная, абстрактная лексика, слова в прямом значении, однозначные; большинство глаголов утрачивает значение конкретного физического действия; в словах иноязычные словообразоват. элементы; суффиксы, придающие отвлечённое значение</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Официально-деловой</td>
+<td style="text-align: left;">Специальная терминология, юридические, административные наименования; канцеляризмы); языковые клише, стандартные обороты; аббревиатуры</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Художественный (язык художественной литературы)</td>
+<td style="text-align: left;">Употребление всех стилистических ресурсов языка – не только литературного, но и элементов нелитературного языка (диалектных, профессиональных, просторечных слов), лексики разных пластов (книжной, высокой, сниженной, разговорной); слова в переносном значении как средство образного представления действительности</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="морфология">Морфология</h2>
+<p>Разговорная речь свободно использует глаголы, местоимения, частицы, междометия. Научная и официальная речь часто предпочитает существительные, в том числе отглагольные (исследование, выполнение), терминологию, составные предлоги. Публицистика сочетает общественно-политическую лексику, оценочные слова, повелительные формы. Художественная речь использует ресурсы разных стилей.</p>
+<h2 id="синтаксис">Синтаксис</h2>
+<div class="table-scroll"><table style="width:98%;">
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 77%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Стиль</strong></th>
+<th style="text-align: left;"><strong>Синтаксис</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Разговорный</td>
+<td style="text-align: left;">Употребление простых неосложнённых и неполных предложений;<br />
+вопросительных, побудительных и восклицательных предложений, различных<br />
+вводных конструкций, обращений, слов-предложений, в том числе<br />
+междометных, предложений с парцелляцией</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Публицистический</td>
+<td style="text-align: left;">Вопросительные, побудительные и восклицательные предложения,<br />
+риторические вопросы, обращения, параллельное построение предложений;<br />
+конструкции как книжной, так и разговорной речи; конструкции, осложнённые<br />
+рядами однородных членов, причастными и деепричастными оборотами;<br />
+вводные и вставные конструкции; инверсия</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Научный</td>
+<td style="text-align: left;">Распространённые, осложнённые предложения с однородными членами,<br />
+причастными и деепричастными оборотами, приложениями, вводными<br />
+конструкциями; СПП с придаточными причины, следствия и т. п.; прямой<br />
+порядок слов в предложении (подлежащее предшествует сказуемому и пр.);<br />
+употребление безличных, неопределённо-личных предложений;<br />
+использование словосочетаний сущ.+ сущ. в род. п.; обилие сложных<br />
+предложений</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Официально-деловой</td>
+<td style="text-align: left;">Значительные по объёму сложные предложения (с придаточными цели,<br />
+причины, условия, отражающими логическое подчинение одних фактов<br />
+другим) и осложнённые предложения (однородные и обособленные члены);<br />
+неэмоциональность; прямой порядок слов; использование назывных<br />
+(номинативных) и безличных предложений</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="типы-речи">Типы речи</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Тип</strong></th>
+<th style="text-align: left;"><strong>Цель</strong></th>
+<th style="text-align: left;"><strong>Пример структуры</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Описание</td>
+<td style="text-align: left;">Показать признаки, внешний вид, состояние</td>
+<td style="text-align: left;">Общее впечатление → детали → оценка.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Повествование</td>
+<td style="text-align: left;">Рассказать о событиях в последовательности</td>
+<td style="text-align: left;">Начало → развитие → завершение.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Рассуждение</td>
+<td style="text-align: left;">Объяснить, обосновать, доказать</td>
+<td style="text-align: left;">Тезис → аргументы → вывод.</td>
+</tr>
+</tbody>
+</table></div>
+<p>В реальных текстах типы речи часто сочетаются. Для деловой переписки полезны краткое обозначение цели, обстоятельства, просьба или следующий шаг.</p>
+<h2 id="деловая-переписка">Деловая переписка</h2>
+<p>Тема: Запрос документов по договору.<br />
+Здравствуйте, Анна!<br />
+Прошу направить подписанный экземпляр договора до 15 декабря. Если потребуется дополнительная информация, я готов её предоставить.<br />
+С уважением, Павел Сысуев</p>
+<blockquote>
+<p><strong>Тон</strong> Избегайте лишней канцелярской сложности: «Прошу сообщить дату встречи» яснее, чем «Прошу осуществить информирование касательно даты проведения встречи».</p>
+</blockquote>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../subjects/russian-language/13-parts-of-speech.html"><span>← Предыдущая</span><strong>Части речи и связность текста</strong></a><a class="pager-next" href="../../subjects/russian-language/15-expressive-language.html"><span>Следующая →</span><strong>Выразительность речи</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
+<script>window.UNIBOOK_PREFIX="../../";</script>
+<script src="../../assets/search-data.js"></script>
+<script src="../../assets/book.js"></script>
+</body></html>

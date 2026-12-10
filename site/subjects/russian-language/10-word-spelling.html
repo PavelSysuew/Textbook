@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sysuew — электронный университетский учебник">
+<title>Слитно, раздельно или через дефис · Sysuew</title>
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="../../styles.css">
+<script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
+<div class="shell">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav">
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-02-normal-correlation.html">Лекция 2. Нормальная корреляция</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-01-multivariate-normal.html">Практическое занятие 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-02-conditional-distribution.html">Практическое занятие 2. Условное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav" open>
+<summary>Русский язык</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/russian-language/index.html">О разделе</a></li>
+<li><a href="../../subjects/russian-language/01-quick-check.html">Быстрая проверка текста</a></li>
+<li><a href="../../subjects/russian-language/02-word-stress.html">Ударение</a></li>
+<li><a href="../../subjects/russian-language/03-word-choice.html">Точное употребление слов</a></li>
+<li><a href="../../subjects/russian-language/04-word-forms.html">Грамматические формы слов</a></li>
+<li><a href="../../subjects/russian-language/05-syntax-and-government.html">Сочетаемость и построение предложений</a></li>
+<li><a href="../../subjects/russian-language/06-roots.html">Гласные и согласные в корне</a></li>
+<li><a href="../../subjects/russian-language/07-prefixes.html">Приставки, Ъ и Ь</a></li>
+<li><a href="../../subjects/russian-language/08-suffixes-and-endings.html">Суффиксы и окончания</a></li>
+<li><a href="../../subjects/russian-language/09-ne-and-ni.html">НЕ и НИ</a></li>
+<li><a href="../../subjects/russian-language/10-word-spelling.html" aria-current="page">Слитно, раздельно или через дефис</a></li>
+<li><a href="../../subjects/russian-language/11-n-and-nn.html">Н и НН</a></li>
+<li><a href="../../subjects/russian-language/12-punctuation.html">Пунктуация в повседневном письме</a></li>
+<li><a href="../../subjects/russian-language/13-parts-of-speech.html">Части речи и связность текста</a></li>
+<li><a href="../../subjects/russian-language/14-styles-and-text-types.html">Стили и типы речи</a></li>
+<li><a href="../../subjects/russian-language/15-expressive-language.html">Выразительность речи</a></li>
+<li><a href="../../subjects/russian-language/16-spelling-dictionary.html">Орфографический словарь</a></li>
+<li><a href="../../subjects/russian-language/17-references.html">Источники и проверка нормы</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../../subjects/russian-language/index.html">Русский язык</a> <span class="crumb-sep">/</span> <span aria-current="page">Слитно, раздельно или через дефис</span></nav>
+<header class="chapter-header"><h1 class="lecture-title">Слитно, раздельно или через дефис</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#союзы-частицы-и-производные-предлоги">Союзы, частицы и производные предлоги</a></li><li class="toc-level-2"><a href="#сложные-слова">Сложные слова</a></li><li class="toc-level-2"><a href="#пол--и-полу-">ПОЛ- и ПОЛУ-</a></li><li class="toc-level-2"><a href="#наречия-2">Наречия</a></li><li class="toc-level-2"><a href="#частицы">Частицы</a></li></ul></nav></details>
+   <div class="reading-body">
+    <p>Служебные слова, сложные слова и наречия.</p>
+<h2 id="союзы-частицы-и-производные-предлоги">Союзы, частицы и производные предлоги</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Слитно</strong></th>
+<th style="text-align: left;"><strong>Раздельно / иной смысл</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">тоже, также (= и)</td>
+<td style="text-align: left;">то же платье, так же, как вчера</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">зато (= но)</td>
+<td style="text-align: left;">за то здание, за то, что помог</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">притом, причём (= к тому же)</td>
+<td style="text-align: left;">при том доме, при чём тут я?</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">оттого, потому, поэтому</td>
+<td style="text-align: left;">от того дерева, по тому адресу, по этому пути</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">итак (= следовательно)</td>
+<td style="text-align: left;">и так было всегда</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">чтобы (= для того чтобы)</td>
+<td style="text-align: left;">что бы мне выбрать?</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">насчёт (= о), ввиду (= из-за)</td>
+<td style="text-align: left;">на счёт в банке, иметь в виду</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">вследствие (= из-за), впоследствии (= потом)</td>
+<td style="text-align: left;">в следствии по делу</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">несмотря на (= вопреки)</td>
+<td style="text-align: left;">не смотря в окно</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">навстречу (= к)</td>
+<td style="text-align: left;">на встречу с другом</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">вроде, наподобие</td>
+<td style="text-align: left;">в роде существительных; на подобие фигур</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">в течение, в продолжение, в заключение</td>
+<td style="text-align: left;">в течении реки, в продолжении романа, в заключении эксперта</td>
+</tr>
+</tbody>
+</table></div>
+<p>Раздельно: в целях, по причине, в связи с, по мере, за счёт, на протяжении. Через дефис: из-за, из-под, по-над. Составные союзы: как будто, потому что, в то время как, несмотря на то что, в связи с тем что, то есть.</p>
+<h2 id="сложные-слова">Сложные слова</h2>
+<p>Слитно: авиабилет, автопарк, видеозапись, микросхема, фотоаппарат, электропоезд, десятилетие, пятизвёздный, железнодорожный (железная дорога), высококвалифицированный. Через дефис: северо-запад, пресс-центр, бизнес-курс, вице-президент, экс-чемпион, гамма-лучи, плащ-палатка, мать-и-мачеха, Ростов-на-Дону. Исключения: блокпост, вицмундир; перекати-поле, сорви-голова.</p>
+<p>Прилагательные: ярко-красный (оттенок), горько-солёный (горький и солёный), научно-технический; но белоснежный, западноевропейский, восточносибирский. Собственные названия: Восточно-Сибирское море. Сочетания наречия и прилагательного обычно раздельны: общественно полезный, методически последовательный, тяжело раненный в голову; тяжелораненый солдат — сложное слово.</p>
+<p><strong>Схема: сложное прилагательное или сочетание слов?</strong></p>
+<p><img src="images/compound-adjectives.png" style="width:100.0%" alt="Схема: сложное прилагательное или сочетание слов?" /></p>
+<h2 id="пол--и-полу-">ПОЛ- и ПОЛУ-</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Через дефис</strong></th>
+<th style="text-align: left;"><strong>Слитно</strong></th>
+<th style="text-align: left;"><strong>Раздельно</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">пол-лимона, пол-арбуза, пол-Москвы</td>
+<td style="text-align: left;">полдома, полчаса, полукруг, вполнакала</td>
+<td style="text-align: left;">пол нового дома, пол чайной ложки</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="наречия-2">Наречия</h2>
+<p>Через дефис: по-новому, по-дружески, по-русски, по-волчьи, во-первых, в-третьих, кое-где, когда-то, как-нибудь, чуть-чуть. Сочетание предлога и прилагательного раздельно: по весеннему пути, но по-весеннему тепло.</p>
+<p><strong>Схема: наречие с по- или предлог с прилагательным?</strong></p>
+<p><img src="images/adverbs-po.png" style="width:100.0%" alt="Схема: наречие с по- или предлог с прилагательным?" /></p>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Слитно</strong></th>
+<th style="text-align: left;"><strong>Раздельно</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">вовремя, вначале, сначала</td>
+<td style="text-align: left;">во время урока, в начале книги, с начала года</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">вдали, вглубь, вдаль</td>
+<td style="text-align: left;">в дали моря, в глубь океана, в даль степи</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">напрямую, всплошную, изредка</td>
+<td style="text-align: left;">на прямую дорогу, в сплошную темноту</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">надвое, втрое, вчетвером, заодно</td>
+<td style="text-align: left;">по двое, на троих, за одно дело</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">назавтра, намного</td>
+<td style="text-align: left;">на завтра, на много дней</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">вновь, наперебой, вполовину</td>
+<td style="text-align: left;">на миг, на бегу, с разбегу, в рассрочку</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">исподлобья, втихомолку, вмиг, наизусть</td>
+<td style="text-align: left;">на дыбы, на запятки, с панталыку, с лихвой, с кондачка, с развальцем</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">вплотную, всерьёз</td>
+<td style="text-align: left;">в упор, в обтяжку, в охапку, в открытую</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ввек, сверху, донизу, сбоку</td>
+<td style="text-align: left;">во веки веков, во веки вечные, в сердцах, на цыпочках</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">навстречу, наутро, начеку</td>
+<td style="text-align: left;">на мировую, на боковую, на попятную, до завтра, на сегодня</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">впереди, вразнобой</td>
+<td style="text-align: left;">без обиняков, без просвету, под силу, под конец, за полдень, за границей</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Проверяйте по словарю</strong> Замена одним наречием или возможность вставить определение помогают различать омонимы, но не гарантируют написание. Важны традиция и контекст. Например, в открытую, в рассрочку, на ощупь — раздельно.</p>
+</blockquote>
+<p><strong>Схема: слитное и раздельное написание наречий. Часть 1</strong></p>
+<p><img src="images/adverbs-together-separate-1.png" style="width:100.0%" alt="Схема: слитное и раздельное написание наречий. Часть 1" /></p>
+<p><strong>Схема: слитное и раздельное написание наречий. Часть 2</strong></p>
+<p><img src="images/adverbs-together-separate-2.png" style="width:100.0%" alt="Схема: слитное и раздельное написание наречий. Часть 2" /></p>
+<h2 id="частицы">Частицы</h2>
+<p>Через дефис: скажи-ка, я-то, кое-кто, кто-либо, кто-нибудь, пришёл-таки, всё-таки. С предлогом: кое у кого. Раздельно: бы, б, ли, ль, же, ж, даже, вот, вон; всё ж таки, где ж таки. Устаревшие частицы -с, -де, -тка присоединяются дефисом: извольте-с, он-де, ну-тка. При сочетании частиц: придёте ли-с.</p>
+<p>Устойчивые сочетания: рука об руку, бок о бок, час от часу, с боку на бок, след в след, честь по чести, чин чином, волк волком, дрожмя дрожит, кишмя кишит.</p>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../subjects/russian-language/09-ne-and-ni.html"><span>← Предыдущая</span><strong>НЕ и НИ</strong></a><a class="pager-next" href="../../subjects/russian-language/11-n-and-nn.html"><span>Следующая →</span><strong>Н и НН</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
+<script>window.UNIBOOK_PREFIX="../../";</script>
+<script src="../../assets/search-data.js"></script>
+<script src="../../assets/book.js"></script>
+</body></html>

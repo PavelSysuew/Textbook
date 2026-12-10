@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sysuew — электронный университетский учебник">
+<title>Выразительность речи · Sysuew</title>
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="../../styles.css">
+<script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
+<div class="shell">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav">
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-02-normal-correlation.html">Лекция 2. Нормальная корреляция</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-01-multivariate-normal.html">Практическое занятие 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-02-conditional-distribution.html">Практическое занятие 2. Условное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav" open>
+<summary>Русский язык</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/russian-language/index.html">О разделе</a></li>
+<li><a href="../../subjects/russian-language/01-quick-check.html">Быстрая проверка текста</a></li>
+<li><a href="../../subjects/russian-language/02-word-stress.html">Ударение</a></li>
+<li><a href="../../subjects/russian-language/03-word-choice.html">Точное употребление слов</a></li>
+<li><a href="../../subjects/russian-language/04-word-forms.html">Грамматические формы слов</a></li>
+<li><a href="../../subjects/russian-language/05-syntax-and-government.html">Сочетаемость и построение предложений</a></li>
+<li><a href="../../subjects/russian-language/06-roots.html">Гласные и согласные в корне</a></li>
+<li><a href="../../subjects/russian-language/07-prefixes.html">Приставки, Ъ и Ь</a></li>
+<li><a href="../../subjects/russian-language/08-suffixes-and-endings.html">Суффиксы и окончания</a></li>
+<li><a href="../../subjects/russian-language/09-ne-and-ni.html">НЕ и НИ</a></li>
+<li><a href="../../subjects/russian-language/10-word-spelling.html">Слитно, раздельно или через дефис</a></li>
+<li><a href="../../subjects/russian-language/11-n-and-nn.html">Н и НН</a></li>
+<li><a href="../../subjects/russian-language/12-punctuation.html">Пунктуация в повседневном письме</a></li>
+<li><a href="../../subjects/russian-language/13-parts-of-speech.html">Части речи и связность текста</a></li>
+<li><a href="../../subjects/russian-language/14-styles-and-text-types.html">Стили и типы речи</a></li>
+<li><a href="../../subjects/russian-language/15-expressive-language.html" aria-current="page">Выразительность речи</a></li>
+<li><a href="../../subjects/russian-language/16-spelling-dictionary.html">Орфографический словарь</a></li>
+<li><a href="../../subjects/russian-language/17-references.html">Источники и проверка нормы</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../../subjects/russian-language/index.html">Русский язык</a> <span class="crumb-sep">/</span> <span aria-current="page">Выразительность речи</span></nav>
+<header class="chapter-header"><h1 class="lecture-title">Выразительность речи</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#звуковые-и-словообразовательные-средства">Звуковые и словообразовательные средства</a></li><li class="toc-level-2"><a href="#синтаксические-и-стилистические-приёмы">Синтаксические и стилистические приёмы</a></li><li class="toc-level-2"><a href="#тропы">Тропы</a></li></ul></nav></details>
+   <div class="reading-body">
+    <p>Словарь литературных и стилистических приёмов.</p>
+<h2 id="звуковые-и-словообразовательные-средства">Звуковые и словообразовательные средства</h2>
+<div class="table-scroll"><table style="width:98%;">
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 47%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Приём</strong></th>
+<th style="text-align: left;"><strong>Пример</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Аллитерация— повтор согласных звуков.</td>
+<td style="text-align: left;">Вечер. Взморье. Вздохи ветра.<br />
+Величавый возглас волн.<br />
+(К. Д. Бальмонт).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ассонанс — повтор гласных (чаще ударных)<br />
+звуков стихотворения.</td>
+<td style="text-align: left;">У наших ушки на макушке!<br />
+Чуть утро осветило пушки<br />
+И леса синие верхушки —<br />
+Французы тут как тут.<br />
+(М. Ю. Лермонтов).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Звукопись— прием усиления<br />
+изобразительности текста с помощью<br />
+повторения ударных и безударных слогов,<br />
+гласных и согласных звуков. Звукопись<br />
+осуществляется через систему звуковых<br />
+повторов, к которым относятся аллитерация,<br />
+ассонанс, звукоподражание.</td>
+<td style="text-align: left;">Люблю ГРОзу в начале мая,<br />
+Когда весенний первый ГРОм,<br />
+Как бы Резвяся и иГРая,<br />
+ГРОхочет в небе голубом.<br />
+ГРемят Раскаты молодые…<br />
+(Ф. Тютчев)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table style="width:98%;">
+<colgroup>
+<col style="width: 44%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Приём</strong></th>
+<th style="text-align: left;"><strong>Пример</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Уменьшительно-ласкательные суффиксы</td>
+<td style="text-align: left;">Помещик был румяненький,<br />
+Осанистый, присадистый<br />
+Шестидесяти лет;<br />
+Он пистолетик выхватил,<br />
+Как сам, такой же толстенький…<br />
+(Н. А. Некрасов).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Суффиксы с экспрессивным оттенком</td>
+<td style="text-align: left;">— Это хорошо, что вы сюда залетели. Я ведь<br />
+слово своё сдержу, стишков больше писать<br />
+не буду.<br />
+(М. А. Булгаков).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Морфемный (словообразовательный)<br />
+повтор</td>
+<td style="text-align: left;">Расстояние: вёрсты, дали…<br />
+Нас расклеили, распаяли,<br />
+В две руки развели, распяв,<br />
+И не знали, что это — сплав.<br />
+(М. И. Цветаева).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="синтаксические-и-стилистические-приёмы">Синтаксические и стилистические приёмы</h2>
+<div class="table-scroll"><table style="width:98%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 31%" />
+<col style="width: 49%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Приём</strong></th>
+<th style="text-align: left;"><strong>Определение</strong></th>
+<th style="text-align: left;"><strong>Пример</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Риторические<br />
+вопросы</td>
+<td style="text-align: left;">вопросы, не требующие<br />
+ответа</td>
+<td style="text-align: left;">И какой же русский не любит быстрой езды?<br />
+(Н. В. Гоголь)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Риторические<br />
+восклицания</td>
+<td style="text-align: left;">передачи кульминации<br />
+чувств</td>
+<td style="text-align: left;">Какое лето, что за лето!<br />
+Да это просто колдовство!<br />
+(Ф. И. Тютчев)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Риторические<br />
+обращения</td>
+<td style="text-align: left;">высказывание, как<br />
+правило, адресуется<br />
+неодушевлённому лицу</td>
+<td style="text-align: left;">Цветы, любовь, деревня, праздность,<br />
+Поля! я предан вам душой.<br />
+(А. С. Пушкин)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Эллипсис</td>
+<td style="text-align: left;">пропуск во фразе какого-<br />
+либо слова, легко<br />
+восстанавливаемого по<br />
+смыслу</td>
+<td style="text-align: left;">Одна одета ризой<br />
+Из снежных облаков;<br />
+Другая же — туникой<br />
+Авроры молодой.<br />
+(А. А. Фет)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Бессоюзие</td>
+<td style="text-align: left;">намеренный пропуск<br />
+союзов между словами в<br />
+словосочетании и<br />
+предложении</td>
+<td style="text-align: left;">Мечтой уношусь я к мечтам позабытым,<br />
+К холмам одиноким, дождями размытым,<br />
+К далёким, стооким, родимым планетам,<br />
+Что светят сквозь ветви таинственным светом.<br />
+(К. Д. Бальмонт)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Многосоюзие</td>
+<td style="text-align: left;">повтор одних и тех же<br />
+союзов</td>
+<td style="text-align: left;">И ароматы… и движенье,<br />
+И шум, и блеск, и красота —<br />
+Зелёный бал – воображенья<br />
+Едва рождённая мечта…<br />
+(И. Ф. Анненский)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ряды однородных<br />
+членов</td>
+<td style="text-align: left;">множественное<br />
+употребление<br />
+однородных членов<br />
+предложения</td>
+<td style="text-align: left;">Я читал, жил чужими выдумками, а поле, усадьба,<br />
+деревня, мужики, лошадь, мухи, шмели, птицы, облака<br />
+— всё жило своей собственной, настоящей жизнью.<br />
+(И. А. Бунин)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Умолчание</td>
+<td style="text-align: left;">умышленно не<br />
+завершённое<br />
+высказывание</td>
+<td style="text-align: left;">Хотя страшился он сказать,<br />
+Нетрудно было б отгадать,<br />
+Когда б… но сердце, чем моложе,<br />
+Тем боязливее, тем строже,<br />
+Хранит причину от людей<br />
+Своих надежд, своих страстей.<br />
+(М. Ю. Лермонтов)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Односоставные<br />
+предложения</td>
+<td style="text-align: left;">предложения, в которых<br />
+грамматическая основа<br />
+состоит только из одного<br />
+главного члена<br />
+(подлежащего или<br />
+сказуемого).</td>
+<td style="text-align: left;">Осень. Сказочный чертог, всем открытый для обзора.<br />
+Просеки лесных дорог, заглядевшихся в озера (Б.<br />
+Пастернак).</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Неполные<br />
+предложения</td>
+<td style="text-align: left;">пропуск одного или<br />
+нескольких компонентов,<br />
+известных или<br />
+подразумеваемых из<br />
+ближайшего контекста<br />
+или ситуации</td>
+<td style="text-align: left;">Калиныч стоял ближе к природе. Хорь же – к людям (И.<br />
+С. Тургенев).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Антитеза</td>
+<td style="text-align: left;">противопоставление</td>
+<td style="text-align: left;">Они сошлись: волна и камень,<br />
+Стихи и проза, лёд и пламень.<br />
+(А. С. Пушкин)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Градация</td>
+<td style="text-align: left;">слова с нарастающим смыслом</td>
+<td style="text-align: left;">В заботе сладостно-туманной<br />
+Не час, не день, не год уйдёт…<br />
+(Е. А. Баратынский)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Анафора</td>
+<td style="text-align: left;">одинаковое начало строк или<br />
+предложений</td>
+<td style="text-align: left;">Гляжу на будущность с боязнью,<br />
+Гляжу на прошлое с тоской…<br />
+(М. Ю. Лермонтов)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Эпифора</td>
+<td style="text-align: left;">одинаковая концовка строк или<br />
+предложений</td>
+<td style="text-align: left;">Милый друг, и в этом тихом доме<br />
+Лихорадка бьёт меня.<br />
+Не найти мне места в тихом доме<br />
+Возле мирного огня!<br />
+(А. А. Блок)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Лексический<br />
+повтор</td>
+<td style="text-align: left;">повтор слова</td>
+<td style="text-align: left;">Жди меня, и я вернусь. / Только очень жди… (К. М.<br />
+Симонов)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Оксюморон</td>
+<td style="text-align: left;">сочетание слов с<br />
+противоположным значением</td>
+<td style="text-align: left;">И убогая роскошь наряда —<br />
+Всё не в пользу её говорит.<br />
+(Н. А. Некрасов)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Инверсия</td>
+<td style="text-align: left;">обратный порядок слов в<br />
+предложении</td>
+<td style="text-align: left;">Скоро получишь ответ ты —<br />
+Весточку в несколько слов!<br />
+(В. С. Высоцкий)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Синтаксический<br />
+параллелизм</td>
+<td style="text-align: left;">одинаковое построение соседних<br />
+предложений</td>
+<td style="text-align: left;">Алмаз шлифуется алмазом,<br />
+Строка диктуется строкой.<br />
+(А. И. Недогонов)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Парцелляция</td>
+<td style="text-align: left;">расчленение высказывания,<br />
+подача информации частями</td>
+<td style="text-align: left;">Боюсь гостиниц. Может, потому,<br />
+Что чувствую, что в номере когда-то<br />
+Остаться мне случится одному.<br />
+Навеки. В самом деле. Без возврата.<br />
+(Е. М. Винокуров)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Цитирование</td>
+<td style="text-align: left;">слова, строки, отрывки из других<br />
+произведений, включённые в<br />
+текст.</td>
+<td style="text-align: left;">Ты нас одних в младой душе носил<br />
+И повторял: “На долгую разлуку<br />
+Нас тайный рок, быть может, осудил!” (А. С.<br />
+Пушкин)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Авторские знаки<br />
+препинания</td>
+<td style="text-align: left;">пунктуация автора, отражающая<br />
+особую авторскую стилевую<br />
+манеру, намеренное отступление<br />
+от действующих норм ради<br />
+достижения стилистических задач</td>
+<td style="text-align: left;">Maть – нe плaкaлa. (М.Горький)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Уточнение</strong> Градация бывает восходящей и нисходящей; оксюморон соединяет несовместимые понятия, инверсия — необычный для контекста порядок слов. Односоставность и неполнота сами по себе не всегда являются выразительными приёмами.</p>
+</blockquote>
+<h2 id="тропы">Тропы</h2>
+<div class="table-scroll"><table style="width:98%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 36%" />
+<col style="width: 45%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Приём</strong></th>
+<th style="text-align: left;"><strong>Значение</strong></th>
+<th style="text-align: left;"><strong>Пример</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Эпитет</td>
+<td style="text-align: left;">образное определение предмета<br />
+или явления</td>
+<td style="text-align: left;">Тёмный, прямой и взыскательный взгляд…<br />
+(М. И. Цветаева)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Сравнение</td>
+<td style="text-align: left;">сопоставление явления или<br />
+понятия с другим явлением</td>
+<td style="text-align: left;">И царица над ребёнком,<br />
+Как орлица над орлёнком…<br />
+(А. С. Пушкин)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Метафора</td>
+<td style="text-align: left;">скрытое сравнение (опущены<br />
+сравнительные союзы)</td>
+<td style="text-align: left;">И может быть — на мой закат печальный<br />
+Блеснёт любовь улыбкою прощальной.<br />
+(А. С. Пушкин)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Олицетворение</td>
+<td style="text-align: left;">наделение неодушевлённых<br />
+предметов признаками и<br />
+свойствами человека</td>
+<td style="text-align: left;">Зима недаром злится…<br />
+(Ф. И. Тютчев)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Метонимия</td>
+<td style="text-align: left;">перенос значения одного слова<br />
+на другое по смежности</td>
+<td style="text-align: left;">Я три тарелки съел…<br />
+(И. А. Крылов)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Синекдоха</td>
+<td style="text-align: left;">(разновидность метонимии)<br />
+перенос наименования<br />
+предмета с его части на целое и<br />
+наоборот или количественная<br />
+замена (употребление<br />
+единственного числа в значении<br />
+множественного)</td>
+<td style="text-align: left;">И слышно было до рассвета,<br />
+Как ликовал француз.<br />
+(М. Ю. Лермонтов)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Гипербола</td>
+<td style="text-align: left;">преувеличение силы, размера,<br />
+значимости чего-нибудь</td>
+<td style="text-align: left;">В сто сорок солнц закат пылал.<br />
+(В. В. Маяковский)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Литота</td>
+<td style="text-align: left;">преуменьшение каких-либо<br />
+качеств, свойств</td>
+<td style="text-align: left;">В больших сапогах, в полушубке овчинном,<br />
+В больших рукавицах… а сам с ноготок!<br />
+(Н. А. Некрасов)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ирония</td>
+<td style="text-align: left;">употребление слова, выражения<br />
+в таком контексте, который<br />
+придаёт ему противоположное<br />
+значение</td>
+<td style="text-align: left;">«Отколе, умная, бредёшь ты, голова?» —<br />
+Лисица, встретяся с Ослом, его спросила.<br />
+(И. А. Крылов)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Метафора — перенос наименования по сходству, а не просто сравнение без союза. Метонимия — перенос по смежности; синекдоха — перенос между частью и целым или количественная замена.</p>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../subjects/russian-language/14-styles-and-text-types.html"><span>← Предыдущая</span><strong>Стили и типы речи</strong></a><a class="pager-next" href="../../subjects/russian-language/16-spelling-dictionary.html"><span>Следующая →</span><strong>Орфографический словарь</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
+<script>window.UNIBOOK_PREFIX="../../";</script>
+<script src="../../assets/search-data.js"></script>
+<script src="../../assets/book.js"></script>
+</body></html>

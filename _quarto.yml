@@ -8,7 +8,7 @@ lang: ru
 
 book:
   title: "Sysuew"
-  subtitle: "Шесть дисциплин в одном электронном издании"
+  subtitle: "Учебные материалы и справочники"
   chapters:
     - index.qmd
     - part: "Численные методы"
@@ -37,6 +37,26 @@ book:
     - part: "Компьютерная графика"
       chapters:
         - subjects/computer-graphics/index.qmd
+    - part: "Русский язык"
+      chapters:
+        - subjects/russian-language/index.qmd
+        - subjects/russian-language/01-quick-check.qmd
+        - subjects/russian-language/02-word-stress.qmd
+        - subjects/russian-language/03-word-choice.qmd
+        - subjects/russian-language/04-word-forms.qmd
+        - subjects/russian-language/05-syntax-and-government.qmd
+        - subjects/russian-language/06-roots.qmd
+        - subjects/russian-language/07-prefixes.qmd
+        - subjects/russian-language/08-suffixes-and-endings.qmd
+        - subjects/russian-language/09-ne-and-ni.qmd
+        - subjects/russian-language/10-word-spelling.qmd
+        - subjects/russian-language/11-n-and-nn.qmd
+        - subjects/russian-language/12-punctuation.qmd
+        - subjects/russian-language/13-parts-of-speech.qmd
+        - subjects/russian-language/14-styles-and-text-types.qmd
+        - subjects/russian-language/15-expressive-language.qmd
+        - subjects/russian-language/16-spelling-dictionary.qmd
+        - subjects/russian-language/17-references.qmd
   page-navigation: true
   search: true
   sidebar:

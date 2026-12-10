@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline compiler: .qmd / Markdown -> MathML HTML pages for 6-subject book.
+"""Offline compiler: .qmd / Markdown -> MathML HTML pages.
 
 Only Pandoc is needed. Subject / chapter inventory lives in book.json.
 """
@@ -122,8 +122,8 @@ def metadata_title(filepath: Path, fallback: str) -> str:
 
 
 def prepare_article(fragment: str, title: str, is_lecture: bool) -> tuple[str, str, str]:
-    """Ensure lectures have one visible title, followed by one page outline."""
-    if is_lecture and not re.search(r'<h1\b', fragment):
+    """Ensure each page has a visible title and a single outline."""
+    if not re.search(r'<h1\b', fragment):
         fragment = f'<h1 class="lecture-title">{html.escape(title)}</h1>\n' + fragment
     manual_outline, outline_id, fragment = take_manual_toc(fragment)
     toc = make_toc(fragment, manual_outline, outline_id)
@@ -260,10 +260,11 @@ def main():
     (OUT/'assets').mkdir(exist_ok=True)
     shutil.copytree(ROOT/'assets'/'fonts', OUT/'assets'/'fonts', dirs_exist_ok=True)
     for subject in MANIFEST['subjects']:
-        src=ROOT/'subjects'/subject['id']/'assets'
-        if src.exists():
-            dest=OUT/'subjects'/subject['id']/'assets'
-            shutil.copytree(src,dest,dirs_exist_ok=True)
+        subject_dir = Path(subject['index']).parent
+        for folder in ('assets', 'images'):
+            source = ROOT / subject_dir / folder
+            if source.is_dir():
+                shutil.copytree(source, OUT / subject_dir / folder, dirs_exist_ok=True)
     search=[]
     for i,page in enumerate(PAGES):
         file=ROOT/page['file']

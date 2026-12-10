@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sysuew — электронный университетский учебник">
+<title>Грамматические формы слов · Sysuew</title>
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="../../styles.css">
+<script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
+<div class="shell">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav">
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-02-normal-correlation.html">Лекция 2. Нормальная корреляция</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-01-multivariate-normal.html">Практическое занятие 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-02-conditional-distribution.html">Практическое занятие 2. Условное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav" open>
+<summary>Русский язык</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/russian-language/index.html">О разделе</a></li>
+<li><a href="../../subjects/russian-language/01-quick-check.html">Быстрая проверка текста</a></li>
+<li><a href="../../subjects/russian-language/02-word-stress.html">Ударение</a></li>
+<li><a href="../../subjects/russian-language/03-word-choice.html">Точное употребление слов</a></li>
+<li><a href="../../subjects/russian-language/04-word-forms.html" aria-current="page">Грамматические формы слов</a></li>
+<li><a href="../../subjects/russian-language/05-syntax-and-government.html">Сочетаемость и построение предложений</a></li>
+<li><a href="../../subjects/russian-language/06-roots.html">Гласные и согласные в корне</a></li>
+<li><a href="../../subjects/russian-language/07-prefixes.html">Приставки, Ъ и Ь</a></li>
+<li><a href="../../subjects/russian-language/08-suffixes-and-endings.html">Суффиксы и окончания</a></li>
+<li><a href="../../subjects/russian-language/09-ne-and-ni.html">НЕ и НИ</a></li>
+<li><a href="../../subjects/russian-language/10-word-spelling.html">Слитно, раздельно или через дефис</a></li>
+<li><a href="../../subjects/russian-language/11-n-and-nn.html">Н и НН</a></li>
+<li><a href="../../subjects/russian-language/12-punctuation.html">Пунктуация в повседневном письме</a></li>
+<li><a href="../../subjects/russian-language/13-parts-of-speech.html">Части речи и связность текста</a></li>
+<li><a href="../../subjects/russian-language/14-styles-and-text-types.html">Стили и типы речи</a></li>
+<li><a href="../../subjects/russian-language/15-expressive-language.html">Выразительность речи</a></li>
+<li><a href="../../subjects/russian-language/16-spelling-dictionary.html">Орфографический словарь</a></li>
+<li><a href="../../subjects/russian-language/17-references.html">Источники и проверка нормы</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../../subjects/russian-language/index.html">Русский язык</a> <span class="crumb-sep">/</span> <span aria-current="page">Грамматические формы слов</span></nav>
+<header class="chapter-header"><h1 class="lecture-title">Грамматические формы слов</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#множественное-число-существительных">Множественное число существительных</a></li><li class="toc-level-2"><a href="#множественное-число-и-значение">Множественное число и значение</a></li><li class="toc-level-2"><a href="#родительный-падеж-множественного-числа">Родительный падеж множественного числа</a></li><li class="toc-level-2"><a href="#род-существительных">Род существительных</a></li><li class="toc-level-2"><a href="#склонение-числительных">Склонение числительных</a></li><li class="toc-level-2"><a href="#собирательные-числительные">Собирательные числительные</a></li><li class="toc-level-2"><a href="#прилагательные-местоимения-глаголы">Прилагательные, местоимения, глаголы</a></li></ul></nav></details>
+   <div class="reading-body">
+    <p>Число, род, падеж, степени сравнения и трудные глагольные формы.</p>
+<h2 id="множественное-число-существительных">Множественное число существительных</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Ед. число</strong></th>
+<th style="text-align: left;"><strong>Мн. число (-ы/-и)</strong></th>
+<th style="text-align: left;"><strong>Ед. число</strong></th>
+<th style="text-align: left;"><strong>Мн. число (-а/-я)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Апте́карь</td>
+<td style="text-align: left;">апте́кари</td>
+<td style="text-align: left;">вексель</td>
+<td style="text-align: left;">векселЯ</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">библиоте́карь</td>
+<td style="text-align: left;">библиоте́кари</td>
+<td style="text-align: left;">вензель</td>
+<td style="text-align: left;">вензелЯ</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">бухга́лтер</td>
+<td style="text-align: left;">бухга́лтеры</td>
+<td style="text-align: left;">ворох</td>
+<td style="text-align: left;">ворохА</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">во́зраст</td>
+<td style="text-align: left;">во́зрасты</td>
+<td style="text-align: left;">директор</td>
+<td style="text-align: left;">директорА</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">вы́бор</td>
+<td style="text-align: left;">вы́боры</td>
+<td style="text-align: left;">дно</td>
+<td style="text-align: left;">доньЯ</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">вы́говор</td>
+<td style="text-align: left;">вы́говоры</td>
+<td style="text-align: left;">доктор</td>
+<td style="text-align: left;">докторА</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">вы́пуск</td>
+<td style="text-align: left;">вы́пуски</td>
+<td style="text-align: left;">катер</td>
+<td style="text-align: left;">катерА</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">гербы</td>
+<td style="text-align: left;">гербы́</td>
+<td style="text-align: left;">китель</td>
+<td style="text-align: left;">кителЯ</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">диспе́тчер</td>
+<td style="text-align: left;">диспе́тчеры</td>
+<td style="text-align: left;">колокол</td>
+<td style="text-align: left;">колоколА</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">догово́р</td>
+<td style="text-align: left;">догово́ры</td>
+<td style="text-align: left;">кружево</td>
+<td style="text-align: left;">кружевА</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">дра́йвер</td>
+<td style="text-align: left;">дра́йверы</td>
+<td style="text-align: left;">купол</td>
+<td style="text-align: left;">куполА</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">инжене́р</td>
+<td style="text-align: left;">инжене́ры</td>
+<td style="text-align: left;">кучер</td>
+<td style="text-align: left;">кучерА</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">инспектор</td>
+<td style="text-align: left;">инспекторы</td>
+<td style="text-align: left;">мастер</td>
+<td style="text-align: left;">мастера́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">инструктор</td>
+<td style="text-align: left;">инструкторы</td>
+<td style="text-align: left;">номер</td>
+<td style="text-align: left;">номера́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">констру́ктор</td>
+<td style="text-align: left;">констру́кторы</td>
+<td style="text-align: left;">округ</td>
+<td style="text-align: left;">округа́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ко́нсул</td>
+<td style="text-align: left;">ко́нсулы</td>
+<td style="text-align: left;">ордер</td>
+<td style="text-align: left;">ордера́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">контейнер</td>
+<td style="text-align: left;">контейнеры</td>
+<td style="text-align: left;">отпуск</td>
+<td style="text-align: left;">отпуска́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">корре́кторр</td>
+<td style="text-align: left;">корре́кторы</td>
+<td style="text-align: left;">паспорт</td>
+<td style="text-align: left;">паспорта́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">лекарь</td>
+<td style="text-align: left;">лекари</td>
+<td style="text-align: left;">повар</td>
+<td style="text-align: left;">повара́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ле́ктор</td>
+<td style="text-align: left;">ле́кторы</td>
+<td style="text-align: left;">погреб</td>
+<td style="text-align: left;">погреба́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ли́фт</td>
+<td style="text-align: left;">ли́фты</td>
+<td style="text-align: left;">поезд</td>
+<td style="text-align: left;">поезда́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">месяц</td>
+<td style="text-align: left;">месяцы</td>
+<td style="text-align: left;">полено</td>
+<td style="text-align: left;">поленья</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">пле́йер</td>
+<td style="text-align: left;">пле́йеры</td>
+<td style="text-align: left;">профессор</td>
+<td style="text-align: left;">профессора́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">при́нтер</td>
+<td style="text-align: left;">при́нтеры</td>
+<td style="text-align: left;">сорт</td>
+<td style="text-align: left;">сорта́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">при́став</td>
+<td style="text-align: left;">при́ставы</td>
+<td style="text-align: left;">стог</td>
+<td style="text-align: left;">стога́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">проже́ктор</td>
+<td style="text-align: left;">проже́кторы</td>
+<td style="text-align: left;">сторож</td>
+<td style="text-align: left;">сторожа́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">реда́ктор</td>
+<td style="text-align: left;">реда́кторы</td>
+<td style="text-align: left;">судно</td>
+<td style="text-align: left;">суда́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ре́ктор</td>
+<td style="text-align: left;">ре́кторы</td>
+<td style="text-align: left;">фельдшер</td>
+<td style="text-align: left;">фельдшера́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">свитер</td>
+<td style="text-align: left;">свитеры</td>
+<td style="text-align: left;">хутор</td>
+<td style="text-align: left;">хутора́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">скла́д</td>
+<td style="text-align: left;">скла́ды</td>
+<td style="text-align: left;">шелк</td>
+<td style="text-align: left;">шелка́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">слесарь</td>
+<td style="text-align: left;">слесари</td>
+<td style="text-align: left;">штабель</td>
+<td style="text-align: left;">штабеля́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">снайпер</td>
+<td style="text-align: left;">снайперы</td>
+<td style="text-align: left;">штемпель</td>
+<td style="text-align: left;">штемпеля́</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">та́бель</td>
+<td style="text-align: left;">та́бели</td>
+<td style="text-align: left;">якорь</td>
+<td style="text-align: left;">якоря́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">токарь</td>
+<td style="text-align: left;">токари</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">то́рт</td>
+<td style="text-align: left;">то́рты</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">тре́нер</td>
+<td style="text-align: left;">тре́неры</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">фро́нт</td>
+<td style="text-align: left;">фро́нты</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">шофе́р</td>
+<td style="text-align: left;">шофе́ры</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Варианты</strong> У ряда слов допустимы две формы: например, сле́сари/слесаря́, инстру́кторы/инструктора́, та́бели/табеля́. Проверяйте стилистические пометы словаря.</p>
+</blockquote>
+<h2 id="множественное-число-и-значение">Множественное число и значение</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Одна форма</strong></th>
+<th style="text-align: left;"><strong>Другая форма</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">образа́ (иконы)</td>
+<td style="text-align: left;">о́бразы (литературные)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">лагеря́ (военные, туристические)</td>
+<td style="text-align: left;">ла́гери (полит. группировки)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">пропуска́ (документы)</td>
+<td style="text-align: left;">про́пуски (прогулы)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">тока́ (место молотьбы)</td>
+<td style="text-align: left;">то́ки (электрические)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">тона́ (переливы цвета)</td>
+<td style="text-align: left;">то́ны (звуковые)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">учителя́ (преподаватели)</td>
+<td style="text-align: left;">учи́тели (идейные руководители)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">адреса́ (новоселов)</td>
+<td style="text-align: left;">а́дресы (поздравительные)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">века́ (средние века́)</td>
+<td style="text-align: left;">ве́ки (на ве́ки вечные)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">года́ (мои года́ - моё богатство)</td>
+<td style="text-align: left;">го́ды (в го́ды войны)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">корпуса́ (кадетские корпуса́, корпуса́ заводов)</td>
+<td style="text-align: left;">ко́рпусы (ко́рпусы часов)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ордена́ и медали</td>
+<td style="text-align: left;">монашеские о́рдены</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">рода́ войск</td>
+<td style="text-align: left;">ро́ды и виды в классификации</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">счета́ банковские</td>
+<td style="text-align: left;">свести счёты с жизнью</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ученые мужи́</td>
+<td style="text-align: left;">мужья́ и жены</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">сыны́ Родины</td>
+<td style="text-align: left;">мои сыновья́</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="родительный-падеж-множественного-числа">Родительный падеж множественного числа</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Слово</strong></th>
+<th style="text-align: left;"><strong>Нет…</strong></th>
+<th style="text-align: left;"><strong>Слово</strong></th>
+<th style="text-align: left;"><strong>Нет…</strong></th>
+<th style="text-align: left;"><strong>Слово</strong></th>
+<th style="text-align: left;"><strong>Нет…</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">армяне</td>
+<td style="text-align: left;">армян</td>
+<td style="text-align: left;">носки</td>
+<td style="text-align: left;">носков</td>
+<td style="text-align: left;">баклажаны</td>
+<td style="text-align: left;">баклажанов</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">башкиры</td>
+<td style="text-align: left;">башкир</td>
+<td style="text-align: left;">чулки</td>
+<td style="text-align: left;">чулок</td>
+<td style="text-align: left;">помидоры</td>
+<td style="text-align: left;">помидоров</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">грузины</td>
+<td style="text-align: left;">грузин</td>
+<td style="text-align: left;">валенки</td>
+<td style="text-align: left;">валенок</td>
+<td style="text-align: left;">вафли</td>
+<td style="text-align: left;">вафель</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">туркмены</td>
+<td style="text-align: left;">туркмен</td>
+<td style="text-align: left;">гектары</td>
+<td style="text-align: left;">гектаров</td>
+<td style="text-align: left;">блюдца</td>
+<td style="text-align: left;">блюдец</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">цыгане</td>
+<td style="text-align: left;">цыган</td>
+<td style="text-align: left;">апельсины</td>
+<td style="text-align: left;">апельсинов</td>
+<td style="text-align: left;">макароны</td>
+<td style="text-align: left;">макарон</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">татары</td>
+<td style="text-align: left;">татар</td>
+<td style="text-align: left;">яблоки</td>
+<td style="text-align: left;">яблок</td>
+<td style="text-align: left;">полотенца</td>
+<td style="text-align: left;">полотенец</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">осетины</td>
+<td style="text-align: left;">осетин</td>
+<td style="text-align: left;">груши</td>
+<td style="text-align: left;">груш</td>
+<td style="text-align: left;">погоны</td>
+<td style="text-align: left;">погон</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ботинки</td>
+<td style="text-align: left;">ботинок</td>
+<td style="text-align: left;">мандарины</td>
+<td style="text-align: left;">мандаринов</td>
+<td style="text-align: left;">мокасины</td>
+<td style="text-align: left;">мокасин</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">сапоги</td>
+<td style="text-align: left;">сапог</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table></div>
+<p>Названия лиц на -анин/-янин обычно теряют -ин: гражданин — граждан, славянин — славян. Названия парных предметов часто имеют нулевое окончание: сапог, чулок; но носков. Названия фруктов и овощей на твёрдый согласный часто имеют -ов: помидоров, мандаринов. Варианты: баклажанов и баклажан, простынь и простыней, бурят и бурятов. Запомните: туфель, свечей, джинсов, яслей, ушей, макарон, комментариев.</p>
+<h2 id="род-существительных">Род существительных</h2>
+<div class="table-scroll"><table style="width:98%;">
+<colgroup>
+<col style="width: 39%" />
+<col style="width: 58%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Категория</strong></th>
+<th style="text-align: left;"><strong>Примеры</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Мужской род</td>
+<td style="text-align: left;">мокасин, рельс, толь, тюль, ферзь, шампунь</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Женский род</td>
+<td style="text-align: left;">босоножка, кроссовка, тапка (тапочка), туфля, оладья, бандероль,<br />
+вуаль, гантель, мозоль</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Средний род</td>
+<td style="text-align: left;">щупальце</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Определение рода несклоняемых существительных</td>
+<td style="text-align: left;">Определение рода несклоняемых существительных</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Неодушевлённые</td>
+<td style="text-align: left;">чаще среднего рода: строгое жюри, хрустальное бра.<br />
+НО! В некоторых случаях соотносится с родовым понятием или старой<br />
+формой: седьмая авеню (улица), свежая кольраби (капуста), вкусный<br />
+кофе (старые формы «кофей», «кофий»)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Называющие лиц</td>
+<td style="text-align: left;">род зависит от пола: очаровательная мисс, лондонский денди</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Называющие лиц по<br />
+профессии</td>
+<td style="text-align: left;">относятся к мужскому роду, хотя могут называть и лиц женского пола:<br />
+военный атташе, известный скульптор В. Мухина</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Названия животных<br />
+и птиц</td>
+<td style="text-align: left;">обычно относятся к мужскому роду, но нужно принимать во внимание<br />
+контекст: забавный какаду, НО шимпанзе кормила детёныша. В<br />
+некоторых случаях учитывается родовое понятие: вкусная иваси<br />
+(сельдь), африканская цеце (муха)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Имена собственные</td>
+<td style="text-align: left;">род определяется по родовому понятию: полноводная Лимпопо (река),<br />
+живописный Сан-Бартоломео(остров)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Аббревиатуры</td>
+<td style="text-align: left;">у несклоняемых — по роду главного слова в полном наименовании:<br />
+ООН приняла резолюцию (Организация Объединённых Наций);<br />
+у склоняемых — по звуковому облику: поступить в технический вуз</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Сложносоставные<br />
+слова</td>
+<td style="text-align: left;">род определяется по слову, которое выражает более общее понятие<br />
+(красивая бабочка-адмирал) или по первой части (удобное кресло-<br />
+кровать)</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Кофе</strong> В строгой письменной речи предпочтителен мужской род: горячий кофе. Средний род допускается в разговорной речи.</p>
+</blockquote>
+<h2 id="склонение-числительных">Склонение числительных</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Падеж</strong></th>
+<th style="text-align: left;"><strong>40</strong></th>
+<th style="text-align: left;"><strong>90</strong></th>
+<th style="text-align: left;"><strong>100</strong></th>
+<th style="text-align: left;"><strong>1,5</strong></th>
+<th style="text-align: left;"><strong>150</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">И. п.</td>
+<td style="text-align: left;">сорок</td>
+<td style="text-align: left;">девяносто</td>
+<td style="text-align: left;">сто</td>
+<td style="text-align: left;">полтора</td>
+<td style="text-align: left;">полтораста</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Р. п.</td>
+<td style="text-align: left;">сорока</td>
+<td style="text-align: left;">девяноста</td>
+<td style="text-align: left;">ста</td>
+<td style="text-align: left;">полутора</td>
+<td style="text-align: left;">полутораста</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Д. п.</td>
+<td style="text-align: left;">сорока</td>
+<td style="text-align: left;">девяноста</td>
+<td style="text-align: left;">ста</td>
+<td style="text-align: left;">полутора</td>
+<td style="text-align: left;">полутораста</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">В. п.</td>
+<td style="text-align: left;">сорок</td>
+<td style="text-align: left;">девяносто</td>
+<td style="text-align: left;">сто</td>
+<td style="text-align: left;">полтора</td>
+<td style="text-align: left;">полтораста</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Т. п.</td>
+<td style="text-align: left;">сорока</td>
+<td style="text-align: left;">девяноста</td>
+<td style="text-align: left;">ста</td>
+<td style="text-align: left;">полутора</td>
+<td style="text-align: left;">полутораста</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">П. п.</td>
+<td style="text-align: left;">сорока</td>
+<td style="text-align: left;">девяноста</td>
+<td style="text-align: left;">ста</td>
+<td style="text-align: left;">полутора</td>
+<td style="text-align: left;">полутораста</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Падеж</strong></th>
+<th style="text-align: left;"><strong>50–80</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">И.п.</td>
+<td style="text-align: left;">пятьдесят, шестьдесят, семьдесят, восемьдесят книг</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Р. п.</td>
+<td style="text-align: left;">пятидесяти, шестидесяти, семидесяти, восьмидесяти книг</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Д. п.</td>
+<td style="text-align: left;">пятидесяти, шестидесяти, семидесяти, восьмидесяти книгам</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">В. п.</td>
+<td style="text-align: left;">пятьдесят, шестьдесят, семьдесят, восемьдесят книг</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Т. п.</td>
+<td style="text-align: left;">пятьюдесятью, шестьюдесятью, семьюдесятью, восемьюдесятью книгами</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">П. п.</td>
+<td style="text-align: left;">о/в пятидесяти, шестидесяти, семидесяти, восьмидесяти книгах</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Падеж</strong></th>
+<th style="text-align: left;"><strong>200–400</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">И. п.</td>
+<td style="text-align: left;">двести, триста, четыреста домов</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Р. п.</td>
+<td style="text-align: left;">двухсот, трёхсот, четырёхсот домов</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Д. п.</td>
+<td style="text-align: left;">двумстам, трёмстам, четырёмстам домам</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">В. п.</td>
+<td style="text-align: left;">двести, триста, четыреста домов</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Т. п.</td>
+<td style="text-align: left;">двумястами, тремястами, четырьмястами домами</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">П. п.</td>
+<td style="text-align: left;">о/в двухстах, трёхстах, четырёхстах домах</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Падеж</strong></th>
+<th style="text-align: left;"><strong>500–900</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">И. п.</td>
+<td style="text-align: left;">пятьсот, шестьсот, семьсот, восемьсот, девятьсот книг/учеников</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Р. п.</td>
+<td style="text-align: left;">пятисот, шестисот, семисот, восьмисот, девятисот книг/учеников</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Д. п.</td>
+<td style="text-align: left;">пятистам, шестистам, семистам, восьмистам, девятистам книгам/ученикам</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">В. п.</td>
+<td style="text-align: left;">пятьсот, шестьсот, семьсот, восемьсот, девятьсот книг/учеников</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Т. п.</td>
+<td style="text-align: left;">пятьюстами, шестьюстами, семьюстами, восемьюстами книгами/учениками</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">П. п.</td>
+<td style="text-align: left;">о/в пятистах, шестистах, семистах, восьмистах, девятистах книгах/учениках</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Творительный падеж</strong> Девятьюстами; восемьюдесятью и восьмьюдесятью. В составном количественном числительном склоняются все части: с двумя тысячами тремястами пятьюдесятью рублями. В составном порядковом — только последнее слово: в две тысячи двадцать шестом году.</p>
+</blockquote>
+<h2 id="собирательные-числительные">Собирательные числительные</h2>
+<p>Двое друзей, трое детей, четверо суток, нас пятеро, семеро козлят. С существительными женского рода, обозначающими взрослых лиц, употребляйте количественные: две студентки. С неодушевлёнными существительными, имеющими ед. число: три стола.</p>
+<h2 id="прилагательные-местоимения-глаголы">Прилагательные, местоимения, глаголы</h2>
+<p>Сравнительная степень: выше, лучше, более удобный. Превосходная: умнейший, самый удобный. Не смешивайте способы: не «более лучше», не «самый величайший».</p>
+<p>Его, её, их — притяжательные формы. После большинства простых предлогов у личных местоимений 3-го лица появляется н: с ним, у неё, к ним. Но: благодаря ему, согласно ей, вопреки им; старше его.</p>
+<p>Класть — положить; печь — пеку — печёт; лечь — лягу — ляг; стеречь — стерегу — стережёт; ткать — тку — ткёт; жечь — жгу — жжёт; хотеть — хочу — хотят; бежать — бегу — бегут. Выздороветь — выздоровею. Вместо сомнительной формы «победю» — одержу победу, смогу победить.</p>
+<p>Причастия: вытерший, ушибший, собранный, заклеенный, допитый, убраны. Постфикс -ся сохраняется: колеблющиеся тени. Действительное причастие называет выполняющего действие (учёный, исследующий объект), страдательное — испытывающий действие объект (объект, исследуемый учёным).</p>
+<p>Деепричастия: лазая, плывя, щипля, махая (маша), сыпля (сыпя), ответив. У многих глаголов формы редки или стилистически ограничены; при сомнении лучше заменить оборот придаточным предложением.</p>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../subjects/russian-language/03-word-choice.html"><span>← Предыдущая</span><strong>Точное употребление слов</strong></a><a class="pager-next" href="../../subjects/russian-language/05-syntax-and-government.html"><span>Следующая →</span><strong>Сочетаемость и построение предложений</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
+<script>window.UNIBOOK_PREFIX="../../";</script>
+<script src="../../assets/search-data.js"></script>
+<script src="../../assets/book.js"></script>
+</body></html>

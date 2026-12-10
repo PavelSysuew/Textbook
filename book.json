@@ -104,6 +104,102 @@
       "description": "Алгоритмы визуализации и компьютерная геометрия",
       "index": "subjects/computer-graphics/index.qmd",
       "pages": []
+    },
+    {
+      "id": "russian-language",
+      "title": "Русский язык",
+      "short": "РЯ",
+      "symbol": "Я",
+      "tone": "language",
+      "description": "Орфография, пунктуация и культура речи",
+      "index": "subjects/russian-language/index.qmd",
+      "pages": [
+        {
+          "file": "subjects/russian-language/01-quick-check.qmd",
+          "title": "Быстрая проверка текста",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/02-word-stress.qmd",
+          "title": "Ударение",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/03-word-choice.qmd",
+          "title": "Точное употребление слов",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/04-word-forms.qmd",
+          "title": "Грамматические формы слов",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/05-syntax-and-government.qmd",
+          "title": "Сочетаемость и построение предложений",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/06-roots.qmd",
+          "title": "Гласные и согласные в корне",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/07-prefixes.qmd",
+          "title": "Приставки, Ъ и Ь",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/08-suffixes-and-endings.qmd",
+          "title": "Суффиксы и окончания",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/09-ne-and-ni.qmd",
+          "title": "НЕ и НИ",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/10-word-spelling.qmd",
+          "title": "Слитно, раздельно или через дефис",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/11-n-and-nn.qmd",
+          "title": "Н и НН",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/12-punctuation.qmd",
+          "title": "Пунктуация в повседневном письме",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/13-parts-of-speech.qmd",
+          "title": "Части речи и связность текста",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/14-styles-and-text-types.qmd",
+          "title": "Стили и типы речи",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/15-expressive-language.qmd",
+          "title": "Выразительность речи",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/16-spelling-dictionary.qmd",
+          "title": "Орфографический словарь",
+          "label": "Тема"
+        },
+        {
+          "file": "subjects/russian-language/17-references.qmd",
+          "title": "Источники и проверка нормы",
+          "label": "Тема"
+        }
+      ]
     }
   ]
 }

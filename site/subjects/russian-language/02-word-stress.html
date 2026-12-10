@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sysuew — электронный университетский учебник">
+<title>Ударение · Sysuew</title>
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="../../styles.css">
+<script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
+<div class="shell">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav">
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-02-normal-correlation.html">Лекция 2. Нормальная корреляция</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-01-multivariate-normal.html">Практическое занятие 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-02-conditional-distribution.html">Практическое занятие 2. Условное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav" open>
+<summary>Русский язык</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/russian-language/index.html">О разделе</a></li>
+<li><a href="../../subjects/russian-language/01-quick-check.html">Быстрая проверка текста</a></li>
+<li><a href="../../subjects/russian-language/02-word-stress.html" aria-current="page">Ударение</a></li>
+<li><a href="../../subjects/russian-language/03-word-choice.html">Точное употребление слов</a></li>
+<li><a href="../../subjects/russian-language/04-word-forms.html">Грамматические формы слов</a></li>
+<li><a href="../../subjects/russian-language/05-syntax-and-government.html">Сочетаемость и построение предложений</a></li>
+<li><a href="../../subjects/russian-language/06-roots.html">Гласные и согласные в корне</a></li>
+<li><a href="../../subjects/russian-language/07-prefixes.html">Приставки, Ъ и Ь</a></li>
+<li><a href="../../subjects/russian-language/08-suffixes-and-endings.html">Суффиксы и окончания</a></li>
+<li><a href="../../subjects/russian-language/09-ne-and-ni.html">НЕ и НИ</a></li>
+<li><a href="../../subjects/russian-language/10-word-spelling.html">Слитно, раздельно или через дефис</a></li>
+<li><a href="../../subjects/russian-language/11-n-and-nn.html">Н и НН</a></li>
+<li><a href="../../subjects/russian-language/12-punctuation.html">Пунктуация в повседневном письме</a></li>
+<li><a href="../../subjects/russian-language/13-parts-of-speech.html">Части речи и связность текста</a></li>
+<li><a href="../../subjects/russian-language/14-styles-and-text-types.html">Стили и типы речи</a></li>
+<li><a href="../../subjects/russian-language/15-expressive-language.html">Выразительность речи</a></li>
+<li><a href="../../subjects/russian-language/16-spelling-dictionary.html">Орфографический словарь</a></li>
+<li><a href="../../subjects/russian-language/17-references.html">Источники и проверка нормы</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../../subjects/russian-language/index.html">Русский язык</a> <span class="crumb-sep">/</span> <span aria-current="page">Ударение</span></nav>
+<header class="chapter-header"><h1 class="lecture-title">Ударение</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#имена-существительные">Имена существительные</a></li><li class="toc-level-2"><a href="#имена-прилагательные">Имена прилагательные</a></li><li class="toc-level-2"><a href="#глаголы">Глаголы</a></li><li class="toc-level-2"><a href="#причастия-и-отглагольные-прилагательные">Причастия и отглагольные прилагательные</a></li><li class="toc-level-2"><a href="#деепричастия">Деепричастия</a></li><li class="toc-level-2"><a href="#наречия">Наречия</a></li></ul></nav></details>
+   <div class="reading-body">
+    <p>Орфоэпический словарь: ударный гласный выделен знаком ударения, буква ё обозначает ударение в обычных словах.</p>
+<h2 id="имена-существительные">Имена существительные</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">аэропо́рты, им. п. мн. ч. сущ.</th>
+<th style="text-align: left;">аэропо́рт</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">ба́нты, им. п. мн. ч. сущ. бант</td>
+<td style="text-align: left;">бо́роду, вин. п. ед. ч. сущ.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">борода́</td>
+<td style="text-align: left;">бухга́лтеров, род. п. мн. ч. сущ.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">бухга́лтер</td>
+<td style="text-align: left;">вероиспове́дание</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">водопрово́д</td>
+<td style="text-align: left;">газопрово́д</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">гражда́нство</td>
+<td style="text-align: left;">дефи́с</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">дешеви́зна</td>
+<td style="text-align: left;">диспансе́р</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">договорённость</td>
+<td style="text-align: left;">докуме́нт</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">досу́г</td>
+<td style="text-align: left;">ерети́к</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">жалюзи́</td>
+<td style="text-align: left;">зна́чимость</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">и́ксы, им. п. мн. ч. сущ. икс</td>
+<td style="text-align: left;">катало́г</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">кварта́л (во всех значениях)</td>
+<td style="text-align: left;">киломе́тр</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ко́нусов, род. п. мн. ч. сущ.</td>
+<td style="text-align: left;">ко́нус</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">коры́сть</td>
+<td style="text-align: left;">кра́ны, им. п. мн. ч. сущ. кран</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">креме́нь; кремня́, род. п. ед.ч.</td>
+<td style="text-align: left;">ле́кторов, род. п. мн. ч. сущ. ле́ктор</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ло́ктя, род. п. ед. ч. сущ. ло́коть; локте́й, род. п. мн. ч.</td>
+<td style="text-align: left;">лыжня́</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ме́стностей, род. п. мн. ч. сущ. ме́стность</td>
+<td style="text-align: left;">наме́рение</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">наро́ст</td>
+<td style="text-align: left;">не́друг</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">неду́г</td>
+<td style="text-align: left;">некроло́г</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">не́нависть</td>
+<td style="text-align: left;">нефтепрово́д</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">новосте́й, род. п. мн. ч. сущ. но́вость</td>
+<td style="text-align: left;">но́гтя, род. п. ед. ч. сущ. но́готь; ногте́й, род. п. мн. ч.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">о́тзыв (о книге), «отклик, мнение, рецензия»</td>
+<td style="text-align: left;">отзы́в (посла из страны), действие по глаг. отозва́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">«потребовать возвращения назад»</td>
+<td style="text-align: left;">о́трочество</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">парте́р</td>
+<td style="text-align: left;">портфе́ль</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">по́ручни</td>
+<td style="text-align: left;">прида́ное</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">призы́в</td>
+<td style="text-align: left;">свёкла</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">сиро́ты, им. п. мн. ч. сущ. сирота́</td>
+<td style="text-align: left;">созы́в</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">сосредото́чение</td>
+<td style="text-align: left;">сре́дства, им. п. мн. ч. сущ. сре́дство</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ста́туя</td>
+<td style="text-align: left;">столя́р</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">тамо́жня</td>
+<td style="text-align: left;">то́рты, им. п. мн. ч. сущ. то́рт</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ту́фля</td>
+<td style="text-align: left;">цеме́нт</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">це́нтнер</td>
+<td style="text-align: left;">цепо́чка</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ша́рфы, им. п. мн. ч. сущ. шарф</td>
+<td style="text-align: left;">шофёр</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">экспе́рт</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="имена-прилагательные">Имена прилагательные</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">верна́, кр. ф. ж. р. прил. ве́рный</th>
+<th style="text-align: left;">зна́чимый</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">краси́вее, сравн. ст. прил. краси́вый; краси́вейший, превосх. ст.</td>
+<td style="text-align: left;">ку́хонный</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ловка́, кр. ф. ж. р. прил. ло́вкий</td>
+<td style="text-align: left;">мозаи́чный</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">опто́вый</td>
+<td style="text-align: left;">прозорли́вый; прозорли́ва, кр. ф. ж. р.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">сли́вовый</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="глаголы">Глаголы</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">брала́, прош. вр. ж. р. глаг. бра́ть; брала́сь, прош. вр. ж. р. глаг. бра́ться</th>
+<th style="text-align: left;">взяла́, прош. вр. ж. р. глаг. взя́ть; взяла́сь, прош. вр. ж. р. глаг. взя́ться</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">влила́сь, прош. вр. ж. р. глаг. вли́ться</td>
+<td style="text-align: left;">ворвала́сь, прош. вр. ж. р. глаг. ворва́ться</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">восприня́ть; восприняла́, прош. вр. ж. р.</td>
+<td style="text-align: left;">воссоздала́, прош. вр. ж. р. глаг. воссозда́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">вручи́т, 3-е л. ед. ч. глаг. вручи́ть</td>
+<td style="text-align: left;">гнала́, прош. вр. ж. р. глаг. гна́ть; гнала́сь, прош. вр. ж. р. глаг. гна́ться</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">добрала́, прош. вр. ж. р. глаг. добра́ть; добрала́сь, прош. вр. ж. р. глаг. добра́ться</td>
+<td style="text-align: left;">дождала́сь, прош. вр. ж. р. глаг. дожда́ться</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">дозвони́тся, 3-е л. ед. ч. глаг. дозвони́ться; дози́ровать</td>
+<td style="text-align: left;">ждала́, прош. вр. ж. р. глаг. жда́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">жило́сь, прош. вр. ср. р. глаг. жи́ться</td>
+<td style="text-align: left;">заку́порить</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">заня́ть; за́нял, заняла́, за́няли, прош. вр.</td>
+<td style="text-align: left;">заперла́, прош. вр. ж. р. глаг. запере́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">запломбирова́ть</td>
+<td style="text-align: left;">защеми́т, 3-е л. ед. ч. глаг. защеми́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">звала́, прош. вр. ж. р. глаг. зва́ть</td>
+<td style="text-align: left;">звони́т, 3-е л. ед. ч. глаг. звони́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ка́шлянуть</td>
+<td style="text-align: left;">кла́ла, прош. вр. ж. р. глаг. кла́сть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">кле́ить</td>
+<td style="text-align: left;">кра́лась, прош. вр. ж. р. глаг. кра́сться</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">кровоточи́ть</td>
+<td style="text-align: left;">лгала́, прош. вр. ж. р. глаг. лга́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">лила́, прош. вр. ж. р. глаг. ли́ть; лила́сь, прош. вр. ж. р. глаг. ли́ться</td>
+<td style="text-align: left;">наврала́, прош. вр. ж. р. глаг. навра́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">надели́т, 3-е л. ед. ч. глаг. надели́ть</td>
+<td style="text-align: left;">надорвала́сь, прош. вр. ж. р. глаг. надорва́ться</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">назвала́сь, прош. вр. ж. р. глаг. назва́ться</td>
+<td style="text-align: left;">накрени́тся, 3-е л. ед. ч. глаг. накрени́ться</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">налила́, прош. вр. ж. р. глаг. нали́ть</td>
+<td style="text-align: left;">нарвала́, прош. вр. ж. р. глаг. нарва́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">нача́ть; на́чал, начала́, на́чали, прош. вр.</td>
+<td style="text-align: left;">обзвони́т, 3-е л. ед. ч. глаг. обзвони́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">облегчи́ть; облегчи́т, 3-е л. ед. ч.</td>
+<td style="text-align: left;">облила́сь, прош. вр. ж. р. глаг. обли́ться</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">обняла́сь, прош. вр. ж. р. глаг. обня́ться</td>
+<td style="text-align: left;">обогнала́, прош. вр. ж. р. глаг. обогна́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ободрала́, прош. вр. ж. р. глаг. ободра́ть</td>
+<td style="text-align: left;">ободри́ть; ободри́т, 3-е л. ед. ч. ободри́ться; ободри́тся, 3-е л. ед. ч.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">обостри́ть</td>
+<td style="text-align: left;">одолжи́ть;</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">одолжи́т, 3-е л. ед. ч.</td>
+<td style="text-align: left;">озло́бить</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">окле́ить</td>
+<td style="text-align: left;">окружи́т, 3-е л. ед. ч. глаг. окружи́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">опо́шлить</td>
+<td style="text-align: left;">осве́домиться; осве́домится, 3-е л. ед. ч.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">отбыла́, прош. вр. ж. р. глаг. отбы́ть</td>
+<td style="text-align: left;">отдала́, прош. вр. ж. р. глаг. отда́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">отку́порить</td>
+<td style="text-align: left;">отозвала́, прош. вр. ж. р. глаг. отозва́ть отозвала́сь, прош. вр. ж. р. глаг. отозва́ться</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">перезвони́т, 3-е л. ед. ч. глаг. перезвони́ть</td>
+<td style="text-align: left;">перелила́, прош. вр. ж. р. глаг. перели́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">плодоноси́ть</td>
+<td style="text-align: left;">пломбирова́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">повтори́т, 3-е л. ед. ч. глаг. повтори́ть</td>
+<td style="text-align: left;">позвала́, прош. вр. ж. р. глаг. позва́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">позвони́т, 3-е л. ед. ч. глаг. позвони́ть</td>
+<td style="text-align: left;">полила́, прош. вр. ж. р. глаг. поли́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">положи́ть; положи́л, прош. вр. м. р.</td>
+<td style="text-align: left;">поня́ть; поняла́, прош. вр. ж. р.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">посла́ла, прош. вр. ж. р. глаг. посла́ть</td>
+<td style="text-align: left;">прибы́ть; при́был, прибыла́, при́были, прош. вр.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">приня́ть; при́нял, приняла́, при́няли, прош. вр.</td>
+<td style="text-align: left;">рвала́, прош. вр. ж. р. глаг. рва́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">сверли́т, 3-е л. ед. ч. глаг. сверли́ть</td>
+<td style="text-align: left;">сняла́, прош. вр. ж. р. глаг. сня́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">соврала́, прош. вр. ж. р. глаг. совра́ть</td>
+<td style="text-align: left;">создала́, прош. вр. ж. р. глаг. созда́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">сорвала́, прош. вр. ж. р. глаг. сорва́ть сори́т, 3-е л. ед. ч. глаг.</td>
+<td style="text-align: left;">сори́ть</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">убрала́, прош. вр. ж. р. глаг. убра́ть</td>
+<td style="text-align: left;">углуби́ть</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">укрепи́т, 3-е л. ед. ч. глаг. укрепи́ть</td>
+<td style="text-align: left;">че́рпать</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">щеми́т, 3-е л. ед. ч. глаг. щеми́ть щёлкать</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="причастия-и-отглагольные-прилагательные">Причастия и отглагольные прилагательные</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">довезённый</th>
+<th style="text-align: left;">за́гнутый</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">за́нятый; занята́, кр. ф. ж. р.</td>
+<td style="text-align: left;">за́пертый</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">заселённый; заселена́, кр. ф. ж. р.</td>
+<td style="text-align: left;">кормя́щий</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">кровоточа́щий</td>
+<td style="text-align: left;">нажи́вший</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">нали́вший</td>
+<td style="text-align: left;">наня́вшийся</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">нача́вший</td>
+<td style="text-align: left;">на́чатый</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">низведённый</td>
+<td style="text-align: left;">облегчённый</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ободрённый</td>
+<td style="text-align: left;">обострённый</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">отключённый</td>
+<td style="text-align: left;">повторённый</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">поделённый</td>
+<td style="text-align: left;">поня́вший</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">при́нятый; принята́, кр. ф. ж. р.</td>
+<td style="text-align: left;">приручённый</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">прожи́вший</td>
+<td style="text-align: left;">снята́, кр. ф. ж. р. прич. сня́тый</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">со́гнутый</td>
+<td style="text-align: left;">углублённый</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="деепричастия">Деепричастия</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">заку́порив</th>
+<th style="text-align: left;">нача́в</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">нача́вшись</td>
+<td style="text-align: left;">отда́в</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">подня́в</td>
+<td style="text-align: left;">поня́в</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">прибы́в</td>
+<td style="text-align: left;">созда́в</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="наречия">Наречия</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">во́время</th>
+<th style="text-align: left;">до́верху</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">доне́льзя</td>
+<td style="text-align: left;">до́низу</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">до́суха</td>
+<td style="text-align: left;">за́светло</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">за́темно</td>
+<td style="text-align: left;">краси́вее, сравн. ст. нар. краси́во</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">надо́лго</td>
+<td style="text-align: left;">ненадо́лго</td>
+</tr>
+</tbody>
+</table></div>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../subjects/russian-language/01-quick-check.html"><span>← Предыдущая</span><strong>Быстрая проверка текста</strong></a><a class="pager-next" href="../../subjects/russian-language/03-word-choice.html"><span>Следующая →</span><strong>Точное употребление слов</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
+<script>window.UNIBOOK_PREFIX="../../";</script>
+<script src="../../assets/search-data.js"></script>
+<script src="../../assets/book.js"></script>
+</body></html>

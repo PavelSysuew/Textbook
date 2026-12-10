@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sysuew — электронный университетский учебник">
+<title>Сочетаемость и построение предложений · Sysuew</title>
+<link rel="icon" href="../../favicon.png" type="image/png" sizes="120x120">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="stylesheet" href="../../styles.css">
+<script>try{let theme=localStorage.getItem('unibook_theme');if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">К содержанию</a>
+<header class="topbar">
+ <div class="topbar-inner">
+  <a class="brand" href="../../index.html"><span class="brand-icon" aria-hidden="true">SY</span> Sysuew</a>
+  <button type="button" class="menu-toggle" id="menu-btn" aria-controls="sidebar" aria-expanded="false">Разделы</button>
+  <a class="catalog-link" href="../../index.html#catalog">Разделы</a>
+  <div class="site-search" role="search">
+   <div class="search-field"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="search-input" type="search" autocomplete="off" aria-label="Поиск по учебнику" aria-controls="search-results" placeholder="Поиск по учебнику"><kbd aria-hidden="true">/</kbd></div>
+   <div id="search-results" aria-live="polite" hidden></div>
+  </div>
+  <button type="button" id="theme-btn" class="theme-toggle" aria-pressed="false" aria-label="Тёмная тема" title="Тёмная тема">◐</button>
+ </div>
+</header>
+<div class="shell">
+ <aside class="sidebar" id="sidebar">
+  <button type="button" class="menu-close" id="menu-close">Закрыть</button>
+  <nav class="book-nav" aria-label="Дисциплины и лекции"><div class="sidebar-caption">Дисциплины</div>
+<details class="subject-nav">
+<summary>Численные методы</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/numerical-methods/index.html">О разделе</a></li>
+<li><a href="../../subjects/numerical-methods/lectures/01-gauss-simple-iterations.html">Лекция 1. Метод Гаусса и метод простых итераций</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>ТВиМС</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/probability-statistics/index.html">О разделе</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-01-multivariate-normal.html">Лекция 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/lecture-02-normal-correlation.html">Лекция 2. Нормальная корреляция</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-01-multivariate-normal.html">Практическое занятие 1. Многомерное нормальное распределение</a></li>
+<li><a href="../../subjects/probability-statistics/lectures/practice-02-conditional-distribution.html">Практическое занятие 2. Условное распределение</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Криптография</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/cryptography/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Машинное обучение</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/machine-learning/index.html">О разделе</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-01-intro-linear-regression.html">Лекция 1. Введение. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-02-linear-regression.html">Лекция 2. Линейная регрессия</a></li>
+<li><a href="../../subjects/machine-learning/lectures/lecture-03-classification.html">Лекция 3. Классификация</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Базы данных</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/databases/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav">
+<summary>Компьютерная графика</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/computer-graphics/index.html">О разделе</a></li>
+</ul></details>
+<details class="subject-nav" open>
+<summary>Русский язык</summary>
+<ul class="subject-chapters">
+<li><a href="../../subjects/russian-language/index.html">О разделе</a></li>
+<li><a href="../../subjects/russian-language/01-quick-check.html">Быстрая проверка текста</a></li>
+<li><a href="../../subjects/russian-language/02-word-stress.html">Ударение</a></li>
+<li><a href="../../subjects/russian-language/03-word-choice.html">Точное употребление слов</a></li>
+<li><a href="../../subjects/russian-language/04-word-forms.html">Грамматические формы слов</a></li>
+<li><a href="../../subjects/russian-language/05-syntax-and-government.html" aria-current="page">Сочетаемость и построение предложений</a></li>
+<li><a href="../../subjects/russian-language/06-roots.html">Гласные и согласные в корне</a></li>
+<li><a href="../../subjects/russian-language/07-prefixes.html">Приставки, Ъ и Ь</a></li>
+<li><a href="../../subjects/russian-language/08-suffixes-and-endings.html">Суффиксы и окончания</a></li>
+<li><a href="../../subjects/russian-language/09-ne-and-ni.html">НЕ и НИ</a></li>
+<li><a href="../../subjects/russian-language/10-word-spelling.html">Слитно, раздельно или через дефис</a></li>
+<li><a href="../../subjects/russian-language/11-n-and-nn.html">Н и НН</a></li>
+<li><a href="../../subjects/russian-language/12-punctuation.html">Пунктуация в повседневном письме</a></li>
+<li><a href="../../subjects/russian-language/13-parts-of-speech.html">Части речи и связность текста</a></li>
+<li><a href="../../subjects/russian-language/14-styles-and-text-types.html">Стили и типы речи</a></li>
+<li><a href="../../subjects/russian-language/15-expressive-language.html">Выразительность речи</a></li>
+<li><a href="../../subjects/russian-language/16-spelling-dictionary.html">Орфографический словарь</a></li>
+<li><a href="../../subjects/russian-language/17-references.html">Источники и проверка нормы</a></li>
+</ul></details></nav>
+ </aside>
+ <div id="scrim" class="scrim" aria-hidden="true"></div>
+ <main class="content-wrap has-toc" id="main-content" tabindex="-1">
+  <article class="content">
+   <div class="reading-heading">
+<nav class="breadcrumb" aria-label="Путь к странице"><a href="../../index.html">Главная</a> <span class="crumb-sep" aria-hidden="true">/</span> <a href="../../subjects/russian-language/index.html">Русский язык</a> <span class="crumb-sep">/</span> <span aria-current="page">Сочетаемость и построение предложений</span></nav>
+<header class="chapter-header"><h1 class="lecture-title">Сочетаемость и построение предложений</h1></header>
+   </div>
+<details class="page-toc" open><summary>На этой странице</summary><nav aria-label="Разделы страницы"><ul class="toc-links"><li class="toc-level-2"><a href="#управление">Управление</a></li><li class="toc-level-2"><a href="#словарь-управления">Словарь управления</a></li><li class="toc-level-2"><a href="#а">А</a></li><li class="toc-level-2"><a href="#б">Б</a></li><li class="toc-level-2"><a href="#в">В</a></li><li class="toc-level-2"><a href="#г">Г</a></li><li class="toc-level-2"><a href="#д">Д</a></li><li class="toc-level-2"><a href="#ж">Ж</a></li><li class="toc-level-2"><a href="#з">З</a></li><li class="toc-level-2"><a href="#и">И</a></li><li class="toc-level-2"><a href="#к">К</a></li><li class="toc-level-2"><a href="#л">Л</a></li><li class="toc-level-2"><a href="#м">М</a></li><li class="toc-level-2"><a href="#н">Н</a></li><li class="toc-level-2"><a href="#о">О</a></li><li class="toc-level-2"><a href="#п">П</a></li><li class="toc-level-2"><a href="#р">Р</a></li><li class="toc-level-2"><a href="#с">С</a></li><li class="toc-level-2"><a href="#т">Т</a></li><li class="toc-level-2"><a href="#у">У</a></li><li class="toc-level-2"><a href="#х">Х</a></li><li class="toc-level-2"><a href="#ц">Ц</a></li><li class="toc-level-2"><a href="#э">Э</a></li><li class="toc-level-2"><a href="#я">Я</a></li><li class="toc-level-2"><a href="#согласование">Согласование</a></li><li class="toc-level-2"><a href="#причастные-и-деепричастные-обороты">Причастные и деепричастные обороты</a></li><li class="toc-level-2"><a href="#однородные-члены-и-косвенная-речь">Однородные члены и косвенная речь</a></li></ul></nav></details>
+   <div class="reading-body">
+    <p>Грамматические связи между словами и частями предложения.</p>
+<h2 id="управление">Управление</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Конструкция</strong></th>
+<th style="text-align: left;"><strong>Нормативный пример</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">благодаря, согласно, вопреки, наперекор, навстречу, наперерез + дательный</td>
+<td style="text-align: left;">Согласно договору; навстречу другу; наперерез машине.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">по + предложный в значении «после»</td>
+<td style="text-align: left;">По приезде, по возвращении, по прочтении.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">скучать по + дательный</td>
+<td style="text-align: left;">Скучать по дому, по вам; традиционный вариант — по вас.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ввиду + родительный; подобно + дательный</td>
+<td style="text-align: left;">Ввиду обстоятельств; подобно облаку.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">оплатить что; заплатить за что</td>
+<td style="text-align: left;">Оплатить услугу; заплатить за услугу.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">заведующий чем; руководитель чего</td>
+<td style="text-align: left;">Заведующий кафедрой; руководитель отдела.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="словарь-управления">Словарь управления</h2>
+<p>Вопросы показывают, какой падеж или предлог обычно требуется. Варианты могут различаться по смыслу.</p>
+<h2 id="а">А</h2>
+<p>абонемент на что</p>
+<p>Абстрагироваться от чего; акцентировать что на чём; альтернатива чему</p>
+<p>Апеллировать к кому, чему; аргументировать что чем</p>
+<h2 id="б">Б</h2>
+<p>беспокоиться о ком – чём и за кого – что</p>
+<p>биться над чем и с чем</p>
+<p>благодарить кого за что</p>
+<p>благодарность кому благодаря кому - чему</p>
+<h2 id="в">В</h2>
+<p>верить во что и чему</p>
+<p>винить в чём и за что</p>
+<p>вникнуть во что</p>
+<p>вопреки чему</p>
+<p>восхищаться кем – чем</p>
+<p>выучиться на кого</p>
+<h2 id="г">Г</h2>
+<p>гарантия чего, чему, от чего и в чём</p>
+<p>гордиться кем, чем</p>
+<p>гордость за кого – что и кем – чем</p>
+<p>готовиться к чему и на что</p>
+<p>грешить чем и против чего</p>
+<p>грустить о ком – чём, по кому – чему и по ком – чём</p>
+<h2 id="д">Д</h2>
+<p>доверие к кому – чему и кому – чему</p>
+<p>доверять что и в чём</p>
+<p>договор о чём и на что</p>
+<p>дожидаться кого – чего</p>
+<p>долг кому и перед кем</p>
+<p>достойный кого – чего</p>
+<p>дрожать за кого – что и над кем — чем</p>
+<h2 id="ж">Ж</h2>
+<p>жертвовать что и чем</p>
+<h2 id="з">З</h2>
+<p>заведующий чем</p>
+<p>заверить что и в чём</p>
+<p>заплатить за что и что</p>
+<p>заслуживать чего</p>
+<p>заслужить что</p>
+<p>заслушаться чего и чем</p>
+<p>засмотреться на кого – что</p>
+<p>защита от кого – чего и против кого – чего защитить кого – что, от кого – чего заявить что и о чём</p>
+<h2 id="и">И</h2>
+<p>избегать кого – чего</p>
+<p>иммунитет к чему и против чего</p>
+<p>исследование чего и о чём</p>
+<p>итог чего – чему</p>
+<h2 id="к">К</h2>
+<p>Командовать кем, чем</p>
+<p>командующий чем</p>
+<p>компенсировать что и чем</p>
+<p>конкурс на что</p>
+<p>консультироваться с кем и у кого</p>
+<h2 id="л">Л</h2>
+<p>лекарство от чего и против чего</p>
+<p>любоваться кем, чем</p>
+<h2 id="м">М</h2>
+<p>молить о чём и кого</p>
+<p>молиться кому – чему и на кого – что</p>
+<h2 id="н">Н</h2>
+<p>надеть что и на кого – что</p>
+<p>начать чем и с чего</p>
+<p>невежественный в чём</p>
+<p>неверие во что</p>
+<p>неспособный к чему и на что</p>
+<p>нетерпимый к кому – чему</p>
+<h2 id="о">О</h2>
+<p>обидеть кого чем</p>
+<p>обидеться на кого – что</p>
+<p>обогатить кого – что чем</p>
+<p>одеть кого – что во что или чем</p>
+<p>описать кого – что</p>
+<p>оплата чего</p>
+<p>оплатить что</p>
+<p>осведомить кого о чём</p>
+<p>осведомлённый в чём и о чём</p>
+<p>ослушаться кого – чего</p>
+<p>отзыв о чём и на что</p>
+<p>отличать что от чего</p>
+<p>оценка кого – чего и кому – чему</p>
+<p>очевидный для кого</p>
+<h2 id="п">П</h2>
+<p>памятник кому – чему и кого – чего</p>
+<p>платить чем за что</p>
+<p>подражать кому – чему в чём</p>
+<p>помощь: с помощью и при помощи постоянство чего и в чём</p>
+<p>превалировать над кем – чем</p>
+<p>превосходить кого – что чем, в чём и по чему превосходство над кем – чем и в чём предостеречь от чего и против чего презрение чего и к чему</p>
+<p>преимущество перед кем – чем и в чём</p>
+<p>пренебречь кем – чем</p>
+<p>претендовать на что</p>
+<p>преуспевать в чём</p>
+<p>притязать на что противник чего и чему</p>
+<h2 id="р">Р</h2>
+<p>равносильный для кого, чему</p>
+<p>раздумывать над чем и о чём</p>
+<p>размышлять над чем и о чём</p>
+<p>разубедить кого в чём</p>
+<p>рассказать что, о чём, про что</p>
+<p>рассуждать о чём</p>
+<p>рецензия на что</p>
+<p>ровесник кого – чего и кому – чему</p>
+<p>роптать на что и за что</p>
+<p>руководитель чего и чем</p>
+<p>руководить кем – чем</p>
+<h2 id="с">С</h2>
+<p>сведущий в чём</p>
+<p>свидетель чего и чему</p>
+<p>свойственный кому – чему</p>
+<p>скучать о ком – чём, по кому – чему и по ком – чём</p>
+<p>следовать кому – чему и за кем – чем</p>
+<p>согласно чему</p>
+<p>средство от чего и против чего</p>
+<p>страх чего, к чему и пред чем</p>
+<h2 id="т">Т</h2>
+<p>талант к чему и на что</p>
+<p>тосковать о ком – чём, по кому – чему и по ком – чём</p>
+<p>тревожиться за кого – что и о ком – чём</p>
+<h2 id="у">У</h2>
+<p>уверенность в чём</p>
+<p>угодить кому – чему</p>
+<p>угроза кому – чему и для кого – чего</p>
+<p>удачливый в чём</p>
+<p>удостоить чего и чем</p>
+<p>указание на что и о чём укорять в чём</p>
+<p>уплатить что и за что</p>
+<p>упор на что и на чём</p>
+<p>управляющий чем</p>
+<p>устойчивость к чему и против чего</p>
+<p>участвовать в чём</p>
+<p>участник чего</p>
+<h2 id="х">Х</h2>
+<p>характеристика кого и на кого</p>
+<p>характерный для кого – чего</p>
+<p>ходатайствовать о ком – чём и за кого – что хозяин чего и чему</p>
+<h2 id="ц">Ц</h2>
+<p>цель: с целью и в целях</p>
+<h2 id="э">Э</h2>
+<p>экспериментировать с кем – чем и над кем – чем</p>
+<p>эпилог чего и к чему</p>
+<h2 id="я">Я</h2>
+<p>Ясность чего и в чём</p>
+<h2 id="согласование">Согласование</h2>
+<p>Опытный врач Смирнова поставила диагноз. Все, кто пришёл, получили письмо. Ребятня бегала. При большинстве, нескольких, группе возможны варианты числа: большинство участников поддержало решение (совокупность) / большинство участников поддержали решение (активность отдельных лиц). Географические названия: под Саратовом, Бородином; фамилии: с Бородиным, но с Чаплином.</p>
+<h2 id="причастные-и-деепричастные-обороты">Причастные и деепричастные обороты</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Ошибка</strong></th>
+<th style="text-align: left;"><strong>Исправление</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Спрыгнув с трамвая, у меня слетела шляпа.</td>
+<td style="text-align: left;">Когда я спрыгнул с трамвая, у меня слетела шляпа.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Посмотрев в окно, мне стало грустно.</td>
+<td style="text-align: left;">Когда я посмотрел в окно, мне стало грустно.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Подъезжая к дому, машина остановилась.</td>
+<td style="text-align: left;">Подъехав к дому, водитель остановил машину.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Приехавшие дети на дачу побежали купаться.</td>
+<td style="text-align: left;">Дети, приехавшие на дачу, побежали купаться.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Мне подарили книгу Толстого, изданного ещё при жизни.</td>
+<td style="text-align: left;">Мне подарили книгу Толстого, изданную ещё при его жизни.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Церковь, которая разрушилась и служившая складом.</td>
+<td style="text-align: left;">Церковь, которая разрушилась и раньше служила складом.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Действия деепричастия и сказуемого обычно относятся к одному субъекту. Возможен оборот при безличной конструкции с инфинитивом: Выполняя работу, необходимо соблюдать правила.</p>
+<h2 id="однородные-члены-и-косвенная-речь">Однородные члены и косвенная речь</h2>
+<div class="table-scroll"><table style="width:98%;">
+<colgroup>
+<col style="width: 48%" />
+<col style="width: 48%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><strong>Правило</strong></th>
+<th style="text-align: left;"><strong>Пример</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">обозначающие родовые и видовые понятия</td>
+<td style="text-align: left;">В комнате два книжных шкафа и мебель.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">далёкие друг от друга по значению</td>
+<td style="text-align: left;">Любил собак и жареные семечки.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">полная и краткая формы прилагательных или<br />
+причастий</td>
+<td style="text-align: left;">Девушка была стройна и красивая.<br />
+Дом достроен и заселённый.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">инфинитив и существительное</td>
+<td style="text-align: left;">Люблю плавание и читать.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">При использовании двойных союзов нужно<br />
+помнить, что части таких союзов должны<br />
+стоять непосредственно рядом с<br />
+однородными членами</td>
+<td style="text-align: left;">Мы не только осмотрели сам город, но и<br />
+некоторые музеи.<br />
+ПРАВИЛЬНО: Мы осмотрели не только сам<br />
+город, но и некоторые музеи.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Если все однородные члены имеют один и тот<br />
+же предлог, его можно пропустить, если же<br />
+предлоги разные, пропуск одного из них<br />
+недопустим</td>
+<td style="text-align: left;">Во время поездки он побывал в нескольких<br />
+музеях, театрах, выставках.<br />
+ПРАВИЛЬНО: Во время поездки он побывал в<br />
+нескольких музеях, театрах, на выставках.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Если однородные члены (часто сказуемые)<br />
+имеют разное управление, то является<br />
+ошибкой использование одного дополнения</td>
+<td style="text-align: left;">Он любил и интересовался творчеством<br />
+молодых поэтов.<br />
+ПРАВИЛЬНО: Он любил творчество молодых<br />
+поэтов и интересовался им.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Не могут быть однородными разнотипные<br />
+синтаксические конструкции</td>
+<td style="text-align: left;">Мне запомнился клоун, всех смешивший и<br />
+который был с красным носом.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Неправильные пары союзов</td>
+<td style="text-align: left;">Не только, а также<br />
+Правильно: Не только, но и</td>
+</tr>
+</tbody>
+</table></div>
+<p>Прямая речь: Анна сказала: «Я вернусь завтра». Косвенная речь: Анна сказала, что вернётся на следующий день. Местоимения и обстоятельства времени меняются в зависимости от точки отсчёта.</p>
+
+    <nav class="page-pager" aria-label="Навигация по страницам"><a class="pager-prev" href="../../subjects/russian-language/04-word-forms.html"><span>← Предыдущая</span><strong>Грамматические формы слов</strong></a><a class="pager-next" href="../../subjects/russian-language/06-roots.html"><span>Следующая →</span><strong>Гласные и согласные в корне</strong></a></nav>
+   </div>
+  </article>
+ </main>
+</div>
+<script>window.UNIBOOK_PREFIX="../../";</script>
+<script src="../../assets/search-data.js"></script>
+<script src="../../assets/book.js"></script>
+</body></html>
